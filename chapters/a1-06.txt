@@ -1,0 +1,316 @@
+# A1 6 | Numbers, time and dates | Les nombres, l'heure et les dates
+goal Catch prices, times, dates and phone numbers the first time you hear them, and say your own without stopping to think.
+tef Announcements and voicemails in the listening test are full of numbers, and a wrong option is often one of the other numbers in the recording. You hear them once.
+
+== 1 From 0 to 69
+|| 0 | *zéro* | 10 | *dix* |
+|| 1 | *un* | 11 | *onze* |
+|| 2 | *deux* | 12 | *douze* |
+|| 3 | *trois* | 13 | *treize* |
+|| 4 | *quatre* | 14 | *quatorze* |
+|| 5 | *cinq* | 15 | *quinze* |
+|| 6 | *six* | 16 | *seize* |
+|| 7 | *sept* | 17 | *dix-sept* |
+|| 8 | *huit* | 18 | *dix-huit* |
+|| 9 | *neuf* | 19 | *dix-neuf* |
+
+|| 20 | *vingt* | 30 | *trente* | 40 | *quarante* | 50 | *cinquante* | 60 | *soixante* |
+Put *et* before *un*, and a hyphen everywhere else: *vingt et un*, *vingt-deux*, *trente et un*, *trente-deux*. *Un* becomes *une* with a feminine noun: *vingt et une personnes*.
+> J'habite au 42, rue Victoria. ~~ J'habite au quarante-deux, rue Victoria. = I live at 42 Victoria Street.
+> Il y a vingt et une personnes dans la salle. = There are twenty-one people in the room.
+> Le bus passe dans cinq minutes. = The bus comes in five minutes.
+- Final letters change with the next word. *Six* and *dix* end in s alone, lose it before a consonant (*six jours*) and turn it into z before a vowel (*six ans*).
+- *Neuf* sounds like "nuhv" in *neuf ans* and *neuf heures*.
+! The pairs that catch people out: *deux* and *douze*, *trois* and *treize*, *six* and *seize*, *cinq* and *quinze*, *treize* and *trente*.
+~ You'll also see hyphens everywhere, *vingt-et-un*, since a spelling reform in 1990. Both are correct.
+
+== 2 From 70 to 1,000, and prices
+After 69, French counts by adding to 60 and then to 80. It's arithmetic, so practise until it stops being arithmetic.
+| Number | French | How it works |
+| 70 | *soixante-dix* | 60 + 10 |
+| 71 | *soixante et onze* | 60 + 11 |
+| 75 | *soixante-quinze* | 60 + 15 |
+| 80 | *quatre-vingts* | 4 × 20 |
+| 81 | *quatre-vingt-un* | 4 × 20 + 1, with no *et* |
+| 90 | *quatre-vingt-dix* | 4 × 20 + 10 |
+| 91 | *quatre-vingt-onze* | 4 × 20 + 11 |
+| 99 | *quatre-vingt-dix-neuf* | 4 × 20 + 19 |
+| 100 | *cent* | never x{un cent} |
+| 250 | *deux cent cinquante* | |
+| 1 000 | *mille* | never x{un mille}, never an s |
+| 2 500 | *deux mille cinq cents* | |
+*Vingt* and *cent* take an s when they're multiplied and nothing follows: *quatre-vingts*, *deux cents*. Add another number and the s goes: *quatre-vingt-trois*, *deux cent dix*.
+> Ça coûte 75 dollars. ~~ Ça coûte soixante-quinze dollars. = It costs 75 dollars.
+> Le loyer est de 1 450 dollars par mois. ~~ Le loyer est de mille quatre cent cinquante dollars par mois. = The rent is $1,450 a month.
+> Le billet est à 12,50 $. ~~ Le billet est à douze dollars cinquante. = The ticket is $12.50.
+- French writes a comma where English has a point, and a space where English has a comma: *{1 450,50 $~mille quatre cent cinquante dollars cinquante}*.
+- Years are read as full numbers: 2027 is *deux mille vingt-sept*.
+! When you hear *soixante* or *quatre-vingt*, wait. *Soixante-douze* is 72, not 60 and then 12. Don't write anything until the number stops.
+~ Belgium and Switzerland say *septante* (70) and *nonante* (90). Québec counts the way France does, but a dollar is often *une piastre*, said "pyass".
+
+== 3 What time is it?
+| Time | Official | Everyday |
+| 8:00 a.m. | *huit heures* | *huit heures du matin* |
+| 9:15 a.m. | *neuf heures quinze* | *neuf heures et quart* |
+| 10:30 a.m. | *dix heures trente* | *dix heures et demie* |
+| 12:00 noon | *douze heures* | *midi* |
+| 2:45 p.m. | *quatorze heures quarante-cinq* | *trois heures moins le quart* |
+| 4:50 p.m. | *seize heures cinquante* | *cinq heures moins dix* |
+| 12:00 midnight | *zéro heure* | *minuit* |
+Stations, clinics, stores and the TEF use the 24-hour clock. Friends use the other one. In writing, the hour is marked with an h: *{14 h 30~quatorze heures trente}*.
+> Il est quelle heure ? = What time is it?
+> Le train part à 17 h 42. ~~ Le train part à dix-sept heures quarante-deux. = The train leaves at 5:42 p.m.
+> J'ai rendez-vous à neuf heures et demie. = I have an appointment at nine-thirty.
+> Le magasin ferme à 21 h. ~~ Le magasin ferme à vingt et une heures. = The store closes at 9 p.m.
+- "At" a time is always *à*: *à midi*, *à huit heures*.
+- You can't leave out *heures*. "It's eight" is *il est huit heures*.
+! Above 12, take away 12 while you listen: *dix-neuf heures* is 7 p.m., not 9.
+! *Et quart*, *et demie* and *moins le quart* only go with the 12-hour clock. Nobody says x{quatorze heures et demie} on a schedule.
+
+== 4 Days, months and dates
+|| *lundi* | *mardi* | *mercredi* | *jeudi* | *vendredi* | *samedi* | *dimanche* |
+
+|| *janvier* | *février* | *mars* | *avril* | *mai* | *juin* |
+|| *juillet* | *août* | *septembre* | *octobre* | *novembre* | *décembre* |
+No capital letters for days or months, and the week starts on Monday.
+| You want to say | Pattern | Hear it |
+| a date | *le* + number + month | *le trois mars* |
+| the first | *le premier* | *le premier mai* |
+| this Monday | no article | *Je travaille lundi.* |
+| every Monday | *le* | *Je travaille le lundi.* |
+| in a month or year | *en* | *en juillet*, *en 2027~deux_mille_vingt-sept* |
+| in a season | *en*, but *au printemps* | *en été*, *en automne*, *en hiver* |
+> Nous sommes le mercredi 30 décembre. ~~ Nous sommes le mercredi trente décembre. = It's Wednesday, December 30.
+> Le cours a lieu le mardi et le jeudi. = The class is on Tuesdays and Thursdays.
+> Mon contrat commence le premier avril. = My contract starts on April 1.
+> Je suis en vacances du 5 au 12 juillet. ~~ Je suis en vacances du cinq au douze juillet. = I'm on vacation from July 5 to 12.
+! A single *le* changes the meaning. *Fermé lundi* is closed this Monday. *Fermé le lundi* is closed every Monday.
+! In numbers, the day comes first: 05/07 is July 5.
+
+== 5 From, until, for, ago
+| French | English | Hear it |
+| *de … à …* | from … to (times) | *de neuf heures à midi* |
+| *du … au …* | from … to (days, dates) | *du lundi au vendredi* |
+| *à partir de* | from, starting | *à partir du trois janvier* |
+| *jusqu'à* | until | *jusqu'à midi* |
+| *avant*, *après* | before, after | *avant midi*, *après dix-huit heures* |
+| *pendant* | for, during | *pendant deux semaines* |
+| *dans* | in, counted from now | *dans dix minutes* |
+| *il y a* | ago | *il y a trois jours* |
+| *sauf* | except | *sauf le dimanche* |
+> La bibliothèque est ouverte du mardi au samedi, de dix heures à dix-huit heures. = The library is open Tuesday to Saturday, 10 a.m. to 6 p.m.
+> Le bureau est fermé jusqu'au 4 janvier. ~~ Le bureau est fermé jusqu'au quatre janvier. = The office is closed until January 4.
+> Rappelez après 14 h. ~~ Rappelez après quatorze heures. = Call back after 2 p.m.
+> Le musée est gratuit, sauf la fin de semaine. = The museum is free, except on weekends.
+- *À* and *le* join into *au*, so before a date it's *jusqu'au* and *à partir du*.
+! *Dans deux heures* is two hours from now. *Il y a deux heures* is two hours ago. *Pendant deux heures* is for two hours.
+~ The weekend is *la fin de semaine* in Québec and *le week-end* in France.
+
+=== words
+# The day
+le jour = day
+la journée = day (all day long)
+le matin = morning
+l'après-midi (m) = afternoon
+le soir = evening
+la nuit = night
+midi = noon
+minuit = midnight
+la minute = minute
+aujourd'hui = today
+demain = tomorrow
+hier = yesterday
+maintenant = now
+tôt = early
+tard = late | Il est tard. = It's late.
+toujours = always
+parfois = sometimes
+# The year
+le mois = month
+l'année (f) = year | Bonne année ! = Happy New Year!
+la fin de semaine = weekend (*le week-end* in France)
+le printemps = spring
+l'été (m) = summer
+l'automne (m) = fall
+l'hiver (m) = winter
+la date = date
+l'anniversaire (m) = birthday
+les vacances (f pl) = vacation
+le jour férié = public holiday
+prochain, prochaine = next | On part la semaine prochaine. = We're leaving next week.
+dernier, dernière = last
+# Appointments and opening hours
+fermer = to close
+confirmer = to confirm
+annuler = to cancel
+déplacer = to move, to reschedule
+rappeler = to call back
+à l'heure = on time
+complet, complète = full, booked up
+le magasin = store
+la bibliothèque = library
+la clinique = clinic
+la carte d'assurance maladie = health card
+# Money
+le billet = ticket, bill (banknote)
+le montant = amount
+la réduction = discount
+le total = total
+plus = more, plus
+moins = less, minus
+
+=== dialogue | Un message vocal | You have a voicemail from a clinic. In the exam you'd hear it once, so hide the text and try that first.
+F Clinique: Bonjour, ici la clinique du Parc. = Hello, this is the Parc clinic.
+F Clinique: Votre rendez-vous du jeudi 14 janvier, à 9 h 30, est annulé. ~~ Votre rendez-vous du jeudi quatorze janvier, à neuf heures trente, est annulé. = Your appointment on Thursday, January 14 at 9:30 is cancelled.
+F Clinique: Le docteur Martin est absent jusqu'au 18. ~~ Le docteur Martin est absent jusqu'au dix-huit. = Dr. Martin is away until the 18th.
+F Clinique: Nous vous proposons le mardi 19, à 16 h 15. ~~ Nous vous proposons le mardi dix-neuf, à seize heures quinze. = We can offer you Tuesday the 19th at 4:15 p.m.
+F Clinique: Pour confirmer, appelez le 604 555-0176, du lundi au vendredi, de 8 h à 17 h. ~~ Pour confirmer, appelez le six cent quatre, cinq cent cinquante-cinq, zéro un, soixante-seize, du lundi au vendredi, de huit heures à dix-sept heures. = To confirm, call 604 555-0176, Monday to Friday, 8 a.m. to 5 p.m.
+F Clinique: Apportez votre carte d'assurance maladie. Merci et bonne journée. = Bring your health card. Thank you and have a good day.
+? Why is the clinic calling? | The appointment is cancelled | Test results are ready | You missed an appointment | The clinic is moving
+w *Est annulé* means "is cancelled". Everything after it is about the new appointment.
+? What time do they offer instead? | Tuesday at 4:15 p.m. | Thursday at 9:30 a.m. | Tuesday at 6:15 p.m. | Monday at 5 p.m.
+w *Seize heures quinze*: 16 minus 12 is 4. Six would be *dix-huit heures*.
+? What should you bring? | Your health card | Your test results | A credit card | Your passport
+w *Apportez votre carte d'assurance maladie.*
+
+=== questions
+1 recognize
+a Which number is *quinze*? | 15 | 5 | 50 | 14
+w *Cinq* is 5, *quinze* is 15, *cinquante* is 50.
+b How do you write 31? | *trente et un* | *trente-un* | *trois et un* | *treize et un*
+w *Et* before *un*, from 21 to 61.
+1 recall
+a Write it in words: 16 = seize
+w The last one with its own name. After that it's *dix-sept*, *dix-huit*, *dix-neuf*.
+b Write it in words: 42 = quarante-deux
+w A hyphen, and no *et*.
+1 transform
+a Write the next number in words: *vingt-neuf* = trente
+w New ten, new word.
+b Write the next number in words: *cinquante* = cinquante et un / cinquante-et-un
+w *Et* appears before *un*.
+1 fix
+a Il y a vingt et un personnes. = Il y a vingt et une personnes. / Il y a vingt-et-une personnes. | *Personne* is feminine, so *un* becomes *une* | *Vingt* should take an s | *Personnes* should be singular
+w *Un* is the only number that changes with the gender.
+b J'ai trente et deux ans. = J'ai trente-deux ans. | *Et* is only used before *un* and *onze* | *Ans* should be *an* | *Trente* should be *trentes*
+w *Trente et un*, but *trente-deux*, *trente-trois*.
+1 hear
+a Il y a treize places. ?? How many seats are there? | 13 | 3 | 30 | 16
+w *Trois*, *treize*, *trente*: one, two and three sounds after the "tr".
+b Il y a soixante-six personnes. ?? How many people are there? | 66 | 60 | 76 | 56
+w *Soixante*, then wait: *six*.
+1 use
+a Say your street number, in words. = J'habite au quarante-sept, rue Cambie. :: habit && <num>
+b Say how many people you work or study with, in words. = Nous sommes vingt-cinq dans l'équipe. :: <num> && \w+ \w+ \w+
+2 recognize
+a Which number is *quatre-vingt-douze*? | 92 | 82 | 80 | 72
+w 4 × 20 + 12.
+b How do you write 71? | *soixante et onze* | *soixante-dix-un* | *soixante et un* | *soixante-onze-un*
+w 60 + 11, and *et* goes before *onze* here.
+2 recall
+a Write it in words: 80 = quatre-vingts
+w With an s, because nothing follows.
+b Write it in words: 75 = soixante-quinze
+w 60 + 15.
+2 transform
+a Write the price in words: 12,50 $ = douze dollars cinquante / douze dollars et cinquante cents / douze dollars cinquante cents
+w The dollars go in the middle.
+b Write the next number in words: *soixante-dix-neuf* = quatre-vingts
+w 79, then a new system: four twenties.
+2 fix
+a Ça coûte deux cent dollars. = Ça coûte deux cents dollars. | *Cent* takes an s when it's multiplied and no number follows | *Dollars* should be *dollar* | *Coûte* should be *coûtent*
+w *Deux cents*, but *deux cent dix*.
+b Le loyer est de un mille dollars. = Le loyer est de mille dollars. | *Mille* never has *un* in front of it | *Mille* should take an s | *De* should be *à*
+w Same for *cent*: "a hundred" is just *cent*.
+2 hear
+a Ça coûte quatre-vingt-quinze dollars. ?? How much is it? | $95 | $85 | $75 | $415
+w 80 + 15. The *quinze* at the end is what decides.
+b Le loyer est de mille trois cent cinquante dollars. ?? How much is the rent? | $1,350 | $1,315 | $3,150 | $1,750
+w *Mille*, then *trois cent*, then *cinquante*.
+2 use
+a Write your rent, or one you've seen in an ad, in words. = Le loyer est de mille deux cents dollars par mois. :: (loyer|paie|paye|coute) && (cent|mille)
+b Write today's date with the year, in words. = Nous sommes le trente décembre deux mille vingt-six. :: <month> && mille
+3 recognize
+a A sign says *{19 h~dix-neuf heures}*. What time is that? | 7 p.m. | 9 p.m. | 7 a.m. | 5 p.m.
+w 19 minus 12 is 7.
+b Which one is 8:45? | *neuf heures moins le quart* | *huit heures moins le quart* | *huit heures et demie* | *neuf heures et quart*
+w Everyday French counts back from the next hour.
+3 recall
+a It's half past ten. (everyday) = Il est dix heures et demie.
+w *Demie* has an e because *heure* is feminine.
+b at noon = à midi
+w *À* with every time, including noon.
+3 transform
+a Say it the everyday way: *quinze heures quinze* = trois heures et quart / trois heures et quart de l'après-midi
+w 15 minus 12, and *quinze* minutes is *et quart*.
+b Say it the official way: *cinq heures et demie de l'après-midi* = dix-sept heures trente
+w 5 plus 12, and *et demie* becomes *trente*.
+3 fix
+a Il est huit. (telling the time) = Il est huit heures. | French never leaves out *heures* | *Il* should be *c'* | *Huit* should be *huits*
+w *Il est huit* leaves people waiting for the rest.
+b Le cours commence en midi. = Le cours commence à midi. | "At" a time is always *à* | *Midi* needs *le* | *Commence* should be *commencer*
+w *En* goes with months and years, *à* goes with the clock.
+3 hear
+a Le train part à dix-huit heures vingt. ?? When does the train leave? | 6:20 p.m. | 8:20 p.m. | 6:05 p.m. | 10:20 a.m.
+w 18 minus 12 is 6. The 8 in *dix-huit* is the trap.
+b Il est trois heures moins dix. ?? What time is it? | 2:50 | 3:10 | 3:50 | 2:10
+w *Moins* takes you back: ten minutes before three.
+3 use
+a Say what time you start and finish work or school, in words. = Je commence à huit heures et je finis à seize heures trente. :: heures? .*(heures?|midi)
+b Say what time it is right now, in words. = Il est vingt heures quinze. :: il est .*(heure|midi|minuit)
+4 recognize
+a What does *le mardi* mean in *Je travaille le mardi*? | every Tuesday | this Tuesday | last Tuesday | on one Tuesday
+w With *le*, it's a habit.
+b How do you say "on May 1"? | *le premier mai* | *le un mai* | *à premier mai* | *le mai premier*
+w Only the first of the month uses *premier*.
+4 recall
+a on July 14 (number in words) = le quatorze juillet
+w *Le*, number, month. No "on", no "of".
+b in the spring = au printemps
+w The only season with *au*.
+4 transform
+a Make it every week: *Je travaille samedi.* = Je travaille le samedi. / Je travaille tous les samedis.
+w One small word, a whole new meaning.
+b Write this date in words, day first: 3/09 = le trois septembre / trois septembre
+w The day comes first, so it isn't March.
+4 fix
+a Mon anniversaire est sur le 5 mars. = Mon anniversaire est le 5 mars. / Mon anniversaire est le cinq mars. | A date takes *le* and no other word | *Anniversaire* should be *vacances* | *Mars* needs a capital letter
+w English says "on March 5". French just says *le*.
+b Je pars au hiver. = Je pars en hiver. | Only *printemps* takes *au* | *Hiver* should be *l'hiver* | *Pars* should be *part*
+w *En été*, *en automne*, *en hiver*, *au printemps*.
+4 hear
+a Le cours commence le premier avril.
+w *Premier* for the first, then *avril* with its final l.
+b Nous sommes fermés le mercredi. ?? When are they closed? | every Wednesday | this Tuesday | every Friday
+w *Le* makes it a habit, and *mercredi* is the middle of the week.
+4 use
+a Say when your birthday is, in words. = Mon anniversaire est le vingt-deux octobre. :: \ble .*<month>
+b Say which days you work, and which days you don't. = Je travaille du lundi au vendredi. Je ne travaille pas le samedi. :: <day> && \b(ne|n')
+5 recognize
+a *Ouvert jusqu'à dix-huit heures* means it's open… | until 6 p.m. | from 6 p.m. | except at 6 p.m. | for 18 hours
+w *Jusqu'à* gives you the end, *à partir de* gives you the start.
+b Fill the gaps: *ouvert … mardi … dimanche* | *du … au* | *de … à* | *le … le* | *à partir … jusqu'à*
+w Days and dates take *du … au*. Times take *de … à*.
+5 recall
+a from Monday to Friday = du lundi au vendredi
+w *Du* is *de* and *le*, *au* is *à* and *le*.
+b two hours ago = il y a deux heures
+w The same words as "there are two hours". The context decides.
+5 transform
+a Change "until" to "starting": *jusqu'à lundi* = à partir de lundi
+w From the end to the beginning.
+b Change "in two days" to "two days ago": *dans deux jours* = il y a deux jours
+w *Dans* looks forward, *il y a* looks back.
+5 fix
+a Le train arrive en dix minutes. (ten minutes from now) = Le train arrive dans dix minutes. | "In", counted from now, is *dans* | *Arrive* should be *arriver* | *Minutes* is masculine
+w *En dix minutes* is how long something takes.
+b Elle est ici jusqu'à le 5 juin. = Elle est ici jusqu'au 5 juin. / Elle est ici jusqu'au cinq juin. | *À* and *le* join into *au* | *Juin* should be *juillet* | *Jusqu'à* should be *pendant*
+w Same as *du lundi au vendredi*.
+5 hear
+a Nous sommes ouverts de dix heures à dix-neuf heures. ?? When do they close? | at 7 p.m. | at 10 p.m. | at 6 p.m. | at 9 p.m.
+w The second number is the closing time: 19 minus 12.
+b La clinique est fermée jusqu'au quatre janvier. / La clinique est fermée jusqu'au 4 janvier.
+w *Jusqu'au* is one breath: "zhus-ko".
+5 use
+a Give the opening hours of a store near you. = Le magasin est ouvert de neuf heures à vingt et une heures, sauf le dimanche. :: ouvert && (\bde .* a |\bdu .* au |jusqu)
+b Leave a voicemail: you can't come, and you suggest another day and time. = Bonjour, je ne peux pas venir mardi. Est-ce que jeudi à dix heures est possible ? :: (ne peux pas|n'est pas possible|annuler|deplacer) && <day>

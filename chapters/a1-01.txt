@@ -1,0 +1,317 @@
+# A1 1 | Sounds and spelling | Les sons et l'orthographe
+goal Read any French word aloud the way it sounds, and spell your name and email over the phone.
+tef The recordings in the listening test play once. You can't catch a word if you expect it to sound the way it's written, so this chapter comes first. Spelling a name comes up in voicemails and in the phone call of the speaking test.
+
+== 1 Silent endings
+Most final consonants are silent. *Petit* ends in a vowel sound, and so does *Paris*. The exceptions are mostly `c`, `r`, `f` and `l`, the consonants in the word "careful".
+| Last letters | Usually | Hear it |
+| `d p s t x z` | silent | *grand*, *trop*, *Paris*, *petit*, *deux*, *chez* |
+| `c r f l` | you hear them | *avec*, *pour*, *neuf*, *avril* |
+| `e` with no accent | silent, but the consonant before it sounds | *grande*, *petite*, *ville* |
+| `-er` on a verb | sounds like `é` | *parler*, *habiter* |
+| `-ent` on a verb | silent | *ils parlent*, *elles habitent* |
+> Il fait froid à Paris en avril. = It's cold in Paris in April.
+> Mon petit frère parle avec Paul. = My little brother is talking with Paul.
+> Elles habitent à Montréal. = They live in Montréal.
+- `c`, `f` and `l` are silent after all in *blanc*, *porc*, *tabac*, *clef*, *gentil* and *outil*.
+- `-er` keeps its r in short words that aren't verbs: *mer*, *hiver*, *cher*, *fier*.
+- A few words keep a consonant you'd expect to lose: *bus*, *fils*, *sens*, *huit*, *août*.
+! *Il parle* and *ils parlent* sound exactly the same. In the listening test, only the words around them tell you whether it's one person or several.
+~ In casual Québec speech you may hear a final t: *lit* said like "leet", *tout* like "toot".
+
+== 2 Nasal vowels
+When n or m comes after a vowel in the same syllable, you don't say the n. The air goes through your nose instead. *Un bon vin blanc* has every one of them.
+| Sound | Spelled | Hear it | How to make it |
+| [ɑ̃] | `an am en em` | *sans*, *chambre*, *enfant*, *temps* | Say "ah" through your nose, jaw loose |
+| [ɔ̃] | `on om` | *non*, *maison*, *nombre* | The same, with your lips rounded |
+| [ɛ̃] | `in im ain aim ein un` | *vin*, *important*, *pain*, *faim*, *plein* | Start from the a in "can", lips spread |
+| [jɛ̃] | `ien` | *bien*, *canadien*, *combien* | A quick "y", then the sound above |
+The nasal sound goes away as soon as a vowel or a second n or m follows, and then you hear a normal n or m: *bon* but *bonne*, *un* but *une*, *plein* but *pleine*, *canadien* but *canadienne*.
+> J'ai faim. = I'm hungry.
+> C'est un bon pain blanc. = It's a good white loaf.
+> Mon enfant a cinq ans. = My child is five years old.
+! *Faim* (hunger) and *fin* (end) sound the same. So do *vingt* (twenty) and *vin* (wine), and *cent* (a hundred), *sans* (without) and *sang* (blood).
+~ In Québec, *un* and *brun* keep their own sound, with rounded lips. In Paris most people say them like *vin*.
+
+== 3 Vowel pairs
+Two or three vowels together usually make one sound, and it's always the same one. Learn these ten and you can read almost anything.
+| Spelled | Sounds like | Hear it |
+| `u` | say "ee", then round your lips and keep your tongue still | *tu*, *rue*, *une* |
+| `ou` | "oo" in "food" | *vous*, *bonjour*, *rouge* |
+| `oi` | "wa" | *moi*, *trois*, *au revoir* |
+| `au eau ô` | "oh", short | *aussi*, *eau*, *bureau*, *hôtel* |
+| `ai ei` | "e" in "bed" | *mais*, *seize*, *semaine* |
+| `eu œu` | "u" in "fur", with no r | *deux*, *heure*, *sœur* |
+| `ail eil ille` | a "y" at the end | *travail*, *soleil*, *famille* |
+| `gn` | "ny" in "canyon" | *montagne*, *ligne* |
+| `ch` | "sh" | *chat*, *chambre* |
+| `qu` | "k", never "kw" | *qui*, *quatre*, *musique* |
+> Tu habites où ? = Where do you live?
+> Ma sœur a deux enfants. = My sister has two children.
+> Au revoir et à bientôt ! = Goodbye and see you soon!
+- *Ville*, *mille* and *tranquille* are the exceptions to `ille`: you hear a normal l.
+- `h` is always silent: *hôtel*, *huit*, *homme*.
+! *Tu* isn't "too". *Rue* (street) and *roue* (wheel) are different words, and so are *dessus* (on top) and *dessous* (underneath). If you say "too", people hear *tout* (all).
+
+== 4 Accents and ç
+Accents aren't decoration. Some change the sound, some change the word, and leaving one out is a spelling mistake in the writing test.
+| Mark | What it does | Hear it |
+| `é` | "ay", cut short | *café*, *été*, *marié* |
+| `è ê` | open "eh" | *père*, *très*, *fête*, *être* |
+| `à ù` | no change in sound, only in meaning | *à*, *là*, *où* |
+| `ë ï` | say the two vowels apart | *Noël*, *maïs* |
+| `ç` | c sounds like "s" before a, o, u | *ça*, *garçon*, *français* |
+The letter c is hard before a, o and u (*café*, *comment*) and soft before e, i and y (*merci*, *cinq*). G works the same way: hard in *gare* and *goût*, soft like the s in "measure" in *manger* and *gilet*.
+| Without the accent | With it |
+| *a* = has | *à* = to, at, in |
+| *ou* = or | *où* = where |
+| *la* = the | *là* = there |
+| *sur* = on | *sûr* = sure |
+| *marche* = walk, step | *marché* = market |
+> Où est le café ? = Where is the café?
+> Il est là ou il est à Montréal ? = Is he there, or is he in Montréal?
+> Ça va très bien, merci. = I'm doing very well, thanks.
+! In the exam you type on a QWERTY keyboard and pick accents on the screen. Practise that way here: press ↑ after a letter to go through its accents.
+
+== 5 Linking words
+French doesn't like two vowels bumping into each other, and it has two ways of avoiding that.
+Elision drops the vowel and writes an apostrophe. It happens to *je*, *le*, *la*, *de*, *ne*, *que*, *me*, *te*, *se* and *ce* before a vowel or a silent h.
+| Two words | Together | Meaning |
+| `je + ai` | *j'ai* | I have |
+| `le + ami` | *l'ami* | the friend |
+| `la + école` | *l'école* | the school |
+| `le + hôtel` | *l'hôtel* | the hotel |
+| `ce + est` | *c'est* | it is |
+Liaison brings a silent consonant back to life, because the next word starts with a vowel.
+| Written | You hear | Hear it |
+| `s x z` | z | *les amis*, *deux ans*, *chez elle* |
+| `t d` | t | *un petit ami*, *un grand hôtel*, *c'est ici* |
+| `n` | n | *un hôtel*, *mon amie*, *en avril* |
+Always link after an article, a number, a pronoun or a short adjective. Never link after *et*: *elle et André*.
+For spelling on the phone, you need the names of the letters. The ones that trip up English speakers are *E~e* ("uh"), *I~i* ("ee"), *G~gé* ("zhay") and *J~ji* ("zhee").
+|| *A~a* | *B~bé* | *C~cé* | *D~dé* | *E~e* | *F~effe* | *G~gé* | *H~hache* | *I~i* |
+|| *J~ji* | *K~ka* | *L~elle* | *M~emme* | *N~enne* | *O~o* | *P~pé* | *Q~ku* | *R~erre* |
+|| *S~esse* | *T~té* | *U~u* | *V~vé* | *W~double_vé* | *X~ixe* | *Y~i_grec* | *Z~zède* | |
+- In an email address, @ is *arobase*, a dot is *point* and a dash is *tiret*. A double letter is *deux*: *deux T~té*.
+- In writing, *tu* never shortens: *tu as*, *tu habites*.
+! A few words that start with h block both elision and liaison, as if the h were a real consonant: *le hockey*, *les haricots*, *le huit mars*.
+~ In Québec, @ is often *a commercial*.
+
+=== words
+# Greetings
+bonjour = hello, good morning
+bonsoir = good evening
+salut = hi, bye (informal)
+au revoir = goodbye
+à bientôt = see you soon
+à demain = see you tomorrow
+Ça va ? = How are you? (informal)
+bienvenue = welcome
+# Being polite
+merci beaucoup = thank you very much
+de rien = you're welcome (informal)
+je vous en prie = you're welcome (formal)
+s'il vous plaît = please (formal) | Votre nom, s'il vous plaît ? = Your name, please?
+s'il te plaît = please (informal)
+pardon = sorry, excuse me
+excusez-moi = excuse me (formal) | Excusez-moi, où est la gare ? = Excuse me, where is the station?
+d'accord = okay, agreed
+# When you don't follow
+Je ne comprends pas. = I don't understand.
+Vous pouvez répéter ? = Can you say that again?
+Plus lentement, s'il vous plaît. = More slowly, please.
+Comment ça s'écrit ? = How is that spelled?
+Qu'est-ce que ça veut dire ? = What does that mean?
+# Giving your details
+le nom = last name | Mon nom, c'est Tremblay. = My last name is Tremblay.
+le prénom = first name
+l'adresse (f) = address
+le courriel = email
+le numéro = number (of a phone, a house)
+le téléphone = phone
+la lettre = letter
+le mot = word
+l'arobase (f) = the @ sign
+le point = dot, period
+le tiret = dash
+épeler = to spell | Vous pouvez épeler votre nom ? = Can you spell your name?
+écrire = to write
+lire = to read
+écouter = to listen to | J'écoute la radio. = I listen to the radio.
+parler = to speak
+# Words that carry the sounds
+l'enfant (m) = child
+la maison = house | Les enfants sont à la maison. = The children are at home.
+le pain = bread
+la rue = street
+l'eau (f) = water
+la sœur = sister
+la famille = family
+le travail = work
+le soleil = sun
+le garçon = boy
+le marché = market | Le marché est à Montréal. = The market is in Montréal.
+la semaine = week
+l'heure (f) = hour, time
+
+=== dialogue | À la réception | Karim calls a language school to sign up for a course. The receptionist takes his details.
+F Réception: École Lumière, bonjour. = Lumière School, hello.
+M Karim: Bonjour, madame. Je voudrais m'inscrire au cours de français. = Hello, ma'am. I'd like to sign up for the French course.
+F Réception: Très bien. Votre nom, s'il vous plaît ? = Very good. Your last name, please?
+M Karim: Haddad. = Haddad.
+F Réception: Comment ça s'écrit ? = How is that spelled?
+M Karim: H, A, deux D, A, D. ~~ hache, a, deux dé, a, dé. = H, A, double D, A, D.
+F Réception: Et votre prénom ? = And your first name?
+M Karim: Karim. K, A, R, I, M. ~~ Karim. Ka, a, erre, i, emme. = Karim. K, A, R, I, M.
+F Réception: Votre adresse courriel ? = Your email address?
+M Karim: karim, point, haddad, arobase, exemple, point, ca. ~~ Karim, point, Haddad, arobase, exemple, point, cé, a. = karim.haddad@exemple.ca.
+F Réception: Merci. Le cours commence le six mars. = Thank you. The course starts on March 6.
+M Karim: Parfait. Merci beaucoup et au revoir ! = Perfect. Thank you very much and goodbye!
+? Why does Karim call? | To sign up for a course | To change his address | To cancel a course | To ask for a job
+w *S'inscrire* means to sign up. You'll meet *je voudrais* (I'd like) again and again: it's the polite way to ask for anything.
+? How many times does the letter D appear in his last name? | Three | Two | One | Four
+w He says *deux D* for the double one, then another D at the end: Haddad.
+? When does the course start? | March 6 | March 16 | May 6 | March 10
+w *Le six mars*. Six and ten are easy to mix up in *six* and *dix*, so listen for the first consonant.
+
+=== questions
+1 recognize
+a In which word do you hear the last letter? | *avec* | *petit* | *trop* | *deux*
+w You usually hear a final c, r, f or l. The t, p and x here are silent.
+b Which word ends in a consonant you don't hear? | *grand* | *neuf* | *avril* | *pour*
+w The d of *grand* is silent. Final f, l and r are usually heard.
+1 recall
+a Write the French word, silent letter included: "too much" = trop
+w You say "tro". The p is only there on paper.
+b Write the French word, silent letter included: "two" = deux
+w You say "deu". The x is silent, until a vowel follows: *deux ans*.
+1 transform
+a Add the letter that makes the t in *petit* heard = petite
+w A final e is silent, but it switches on the consonant before it.
+b Add the letter that makes the d in *grand* heard = grande
+w A final e is silent, but it switches on the consonant before it.
+1 fix
+a Ils parle français. = Ils parlent français. | With *ils*, the verb ends in `-ent`, even though you don't hear it | *Français* needs a capital letter | *Ils* is only for women
+w *Il parle* and *ils parlent* sound the same. The ending exists only on paper, so the writing test is where it counts.
+b Elles habite à Montréal. = Elles habitent à Montréal. | With *elles*, the verb ends in `-ent`, even though you don't hear it | *À* should have no accent | *Elles* should be *elle est*
+w *Elle habite* and *elles habitent* have the same verb sound. You do hear a z between *elles* and *habitent*.
+1 hear
+a une grande maison ?? Which one do you hear? | *une grande maison* | *un grand maison* | *une grosse maison* | *une grande saison*
+w You hear the d because an e follows it: *grande*.
+b un petit frère ?? Which one do you hear? | *un petit frère* | *une petite sœur* | *un petit verre* | *une petite rue*
+w No t at the end of *petit*, so it's masculine.
+1 use
+a Write a sentence with *ils parlent* and a language. Then say it aloud. = Ils parlent français et anglais. :: ils parlent \w+
+b Write a sentence with *elles habitent* and a city. Then say it aloud. = Elles habitent à Vancouver. :: elles habitent a \w+
+2 recognize
+a Which word does not have a nasal vowel? | *bonne* | *bon* | *pain* | *temps*
+w The double n brings back a normal n: *bonne*.
+b Which word has the same vowel as *pain*? | *vin* | *bon* | *sans* | *une*
+w `ain` and `in` are two spellings of one sound.
+2 recall
+a a child (with *un*) = un enfant
+w Two nasal vowels, and a liaison: you hear "un-n-enfant".
+b the bread (with *le*) = le pain
+w `ain` is one nasal sound. No n at the end.
+2 transform
+a Write the feminine, where you hear a normal n: *bon* = bonne
+w Double the n and add e. The nose sound disappears.
+b Write the feminine, where you hear a normal n: *canadien* = canadienne
+w `-ien` becomes `-ienne`, and the n comes back.
+2 fix
+a J'ai fin. = J'ai faim. | *Fin* means "end". "Hunger" sounds the same but is spelled *faim* | *J'ai* should be *je suis* | It needs an article: *la fin*
+w Same sound, two words. Only the spelling shows which one you mean.
+b Mon enfant a vint ans. = Mon enfant a vingt ans. | *Vingt* is spelled with a silent g and t | *Ans* should be *an* | *Mon* should be *ma*
+w *Vingt* sounds just like *vin*, and the g and t are silent. You hear the t only when a vowel follows: *vingt ans*.
+2 hear
+a un bon vin blanc
+w All the nasal vowels in four words: *un*, *bon*, *vin*, *blanc*.
+b C'est un bon pain.
+w *Bon* has rounded lips and *pain* has spread lips. That's how you tell them apart.
+2 use
+a Write a short sentence with *faim* or *pain*. = J'ai faim et je voudrais du pain. :: faim|pain && \w+ \w+
+b Write a short sentence with *maison* or *enfant*. = L'enfant est à la maison. :: maison|enfant && \w+ \w+
+3 recognize
+a Which word has the "wa" sound? | *trois* | *vous* | *rue* | *deux*
+w `oi` always says "wa": *trois*, *moi*, *au revoir*.
+b Which pair does not sound the same? | *tu* and *tout* | *eau* and *haut* | *mère* and *mer* | *sans* and *cent*
+w *Tu* has your lips rounded around an "ee". *Tout* is a plain "oo".
+3 recall
+a the street = la rue
+w `u` in *rue* is the "ee with round lips" sound. Written `ou`, it would be a wheel.
+b the water = l'eau
+w Three vowels, one sound: "oh".
+3 transform
+a Change `u` to `ou` in *rue* and you get "wheel". Write that word. = roue / la roue
+w One letter more, and the street becomes a wheel.
+b Change `ou` to `u` in *tout*, drop the last letter, and you get "you". Write that word. = tu
+w *Tout* (all) and *tu* (you) are the pair English speakers mix up most.
+3 fix
+a Ma seur habite ici. = Ma sœur habite ici. | *Sœur* is spelled with œ, an o and an e joined together | *Ma* should be *mon* | *Habite* needs `-ent`
+w `œu` and `eu` make the same sound, so you have to remember the spelling.
+b Le bureu est ici. = Le bureau est ici. | The "oh" sound at the end of a word is usually spelled `-eau` | *Bureau* is feminine | *Est* should be *et*
+w *Bureau*, *eau*, *beau*, *gâteau*: the family of `-eau` words is large, and nearly all are masculine.
+3 hear
+a Tu habites où ?
+w *Tu* and *où* in one sentence: spread your tongue forward for the first and pull it back for the second.
+b la rue ?? Which one do you hear? | *la rue* (the street) | *la roue* (the wheel) | *la route* (the road)
+w The tongue stays forward for `u`. For `ou` it moves back.
+3 use
+a Write a sentence with *deux* or *trois*. = J'ai deux sœurs et trois frères. :: deux|trois && \w+ \w+
+b Ask someone where they live, with *tu* or *vous*. = Vous habitez où ? :: tu habites|vous habitez|habites-tu|habitez-vous && \bou\b
+4 recognize
+a What does *Où est-il ?* ask? | Where is he? | Or is he? | Who is he? | How is he?
+w *Où* with an accent is "where". *Ou* without one is "or".
+b Why does *garçon* need a cedilla? | Without it, the c would sound like "k" | It shows the plural | It makes the o long | It replaces an old s
+w Before a, o and u, a plain c is hard. The cedilla keeps it soft.
+4 recall
+a! where = où
+w The accent is the only difference between "where" and "or".
+b! the French language (with *le*) = le français
+w Two things to remember: the cedilla, and no capital letter for a language.
+4 transform
+a! Add one accent to *marche* (a walk) to get "market" = marché
+w Now you hear the last letter: *marché* has two syllables.
+b! Add one accent to *la* (the) to get "there" = là
+w Same sound, different word.
+4 fix
+a! Ou est la gare ? = Où est la gare ? | Without an accent, *ou* means "or" | *Gare* is masculine | *Est* should be *a*
+w "Or is the station?" makes no sense. "Where" always has its accent.
+b! Il habite a Montréal. = Il habite à Montréal. | Without an accent, *a* means "has" | *Habite* should be *habiter* | A city needs an article
+w *Il a* is "he has". *Il habite à* is "he lives in".
+4 hear
+a Ça va très bien, merci.
+w Three marks to write: ç, è, and none on *merci*.
+b Le marché est à Montréal.
+w *Marché* ends in é, so you hear it. *À* before a city takes its accent.
+4 use
+a Write a question with *où*. = Où est le marché ? :: (^| )où( |$) && \w+ \w+
+b Say where you are, with *à* and a city. = Je suis à Vancouver. :: (^| )à \S+
+5 recognize
+a Where do you hear a z between the two words? | *les amis* | *les livres* | *un ami* | *la rue*
+w The s of *les* wakes up before a vowel. Before the l of *livres* it stays silent.
+b Which one is written correctly? | *l'école* | *la école* | *le école* | *lécole*
+w *La* drops its a before a vowel and takes an apostrophe.
+5 recall
+a the friends = les amis
+w You hear "lay-zah-mee". The z is the s of *les*.
+b I have = j'ai
+w *Je* drops its e before a vowel.
+5 transform
+a Join them the way French does: `je + habite` = j'habite
+w The h is silent, so *habite* counts as starting with a vowel.
+b Join them the way French does: `le + hôtel` = l'hôtel
+w Silent h again: *l'hôtel*, and *un hôtel* with a liaison.
+5 fix
+a Je aime le café. = J'aime le café. | *Je* loses its e before a vowel | *Aime* should be *aimer* | *Café* is feminine
+w You never see *je* in front of a vowel. It's always *j'*.
+b C'est le amie de Paul. = C'est l'amie de Paul. | *Le* and *la* become *l'* before a vowel | *C'est* should be *est* | *Paul* needs an article
+w *L'amie* hides the gender. The e at the end shows it's a woman.
+5 hear
+a J'ai deux amis à Paris.
+w You hear a z between *deux* and *amis*. It belongs to the x.
+b C'est un grand hôtel.
+w Two liaisons: *c'est-t-un* and *grand-t-hôtel*. The d of *grand* sounds like t.
+5 use
+a Spell your last name the way you'd say it on the phone, letter by letter. = M, A, R, T, I, N. :: \w\W+\w\W+\w
+b Write a sentence with *j'ai* and a number. = J'ai deux amis à Montréal. :: j'ai && \b(un|une|deux|trois|quatre|cinq|six|sept|huit|neuf|dix|vingt|\d+)\b

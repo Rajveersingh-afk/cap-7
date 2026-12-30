@@ -1,0 +1,307 @@
+# A1 8 | Food and shopping | Manger et faire les courses
+goal Order a meal, buy food by the kilo, say something is too big or too expensive, and take it back to the store.
+tef The listening test starts with short everyday conversations, and stores and restaurants are natural settings for them. In reading, choosing between *du*, *de* and *des* is just the kind of thing a gap sentence checks.
+
+== 1 Some: du, de la, de l', des
+When you mean "some of it" and don't count, French needs a word. English often says nothing at all: "I drink coffee" is *je bois du café*.
+| | Masculine | Feminine | Before a vowel | Several |
+| some | *m{du} pain* | *f{de la} viande* | *de l'eau* | *des légumes* |
+Which article you choose changes the meaning.
+| You mean | Use | Hear it |
+| the thing in general: like, love, hate, prefer | *le, la, les* | *J'aime le café.* |
+| some of it: eat, drink, buy, take, want | *du, de la, de l', des* | *Je bois du café.* |
+| one whole one | *un, une* | *Un café, s'il vous plaît.* |
+*Boire* (drink) is irregular.
+|| *je bois* | *tu bois* | *il boit* | *nous buvons* | *vous buvez* | *ils boivent* |
+> Je mange du riz et des légumes. = I eat rice and vegetables.
+> Elle boit de l'eau avec le repas. = She drinks water with the meal.
+> J'adore le fromage, mais je n'achète pas de viande. = I love cheese, but I don't buy meat.
+! *Je mange du poulet* means you eat chicken. *Je mange le poulet* means you eat the whole chicken, the one on the table.
+! After *pas*, all four become *de*: *je ne bois pas de café*.
+
+== 2 How much: a word of quantity and de
+After any quantity it's just *de*, or *d'* before a vowel, whatever the noun.
+| Exact | | Roughly | |
+| *un kilo de pommes* | a kilo of apples | *beaucoup de fruits* | a lot of fruit |
+| *un litre de lait* | a litre of milk | *un peu de sel* | a little salt |
+| *une bouteille d'eau* | a bottle of water | *assez de pain* | enough bread |
+| *un paquet de pâtes* | a pack of pasta | *trop de sucre* | too much sugar |
+| *une boîte de thon* | a can of tuna | *moins de bruit* | less noise |
+| *une tranche de jambon* | a slice of ham | *combien de jours* | how many days |
+| *un morceau de fromage* | a piece of cheese | *pas de lait* | no milk |
+> Je voudrais un kilo de tomates et une bouteille d'huile. = I'd like a kilo of tomatoes and a bottle of oil.
+> Il y a trop de sel dans la soupe. = There's too much salt in the soup.
+> Vous avez assez de place ? = Do you have enough room?
+- "Most people" is the exception, with *des*: *la plupart des gens*.
+! "A lot of people" is *beaucoup de gens*. x{Beaucoup des} is almost always a mistake.
+~ At a market in Québec, prices are often by the pound: *une livre* is about 450 grams. In France *une livre* is 500 grams.
+
+== 3 Ordering politely
+| Too direct | Better |
+| *Je veux un café.* | *Je voudrais un café, s'il vous plaît.* |
+| *Donnez-moi le menu.* | *Est-ce que je peux avoir le menu ?* |
+| *L'addition !* | *L'addition, s'il vous plaît.* |
+What you'll hear from the other side of the counter:
+| French | English |
+| *Vous avez choisi ?* | Have you decided? |
+| *Et comme boisson ?* | And to drink? |
+| *Vous désirez autre chose ?* | Would you like anything else? |
+| *C'est sur place ou à emporter ?* | Is it for here or to go? |
+| *Par carte ou en espèces ?* | Card or cash? |
+> Je vais prendre le plat du jour. = I'll have the daily special.
+> Qu'est-ce que vous me conseillez ? = What do you recommend?
+> Je suis allergique aux noix. = I'm allergic to nuts.
+> Est-ce qu'il y a de la viande dans la soupe ? = Is there meat in the soup?
+~ Meals move by one. In Québec it's *le déjeuner* in the morning, *le dîner* at noon, *le souper* in the evening. In France it's *le petit déjeuner*, *le déjeuner*, *le dîner*. An invitation to *dîner* is at noon in Montréal and at night in Paris.
+~ The bill is *la facture* in Québec and *l'addition* in France.
+
+== 4 This and that: ce, cet, cette, ces
+| Masculine | Before a vowel | Feminine | Several |
+| *m{ce} magasin* | *m{cet} article* | *f{cette} robe* | *ces chaussures* |
+One set of words covers "this", "that", "these" and "those". To insist, add *-ci* (this one here) or *-là* (that one there): *cette robe-ci*, *cette robe-là*.
+With time, it's how you say "this" or "tonight": *ce matin*, *cet après-midi*, *ce soir*, *cette semaine*.
+> Je peux essayer ces chaussures ? = Can I try on these shoes?
+> Cet appareil est en solde. = This device is on sale.
+> Cette offre est valable jusqu'à dimanche. = This offer is good until Sunday.
+- When you point instead of naming it, say *ça*: *je prends ça*, *c'est combien, ça ?*
+! *Cet* and *cette* sound the same, so your ear can't help you with the spelling. The noun decides: *cet article* (masculine), *cette offre* (feminine).
+
+== 5 Too big, big enough, cheaper
+| French | English |
+| *trop cher* | too expensive |
+| *assez grand* | big enough |
+| *plus petit* | smaller |
+| *moins cher* | cheaper |
+| *plus grand que l'autre* | bigger than the other one |
+| *aussi bon que l'autre* | as good as the other one |
+| *le moins cher* | the cheapest |
+*Trop* and *assez* go straight before an adjective (*trop cher*), and take *de* before a noun (*trop de sel*).
+> C'est trop grand. Vous avez une taille plus petite ? = It's too big. Do you have a smaller size?
+> Ce modèle est moins cher que l'autre. = This model is cheaper than the other one.
+> Je voudrais échanger cet article. J'ai le reçu. = I'd like to exchange this item. I have the receipt.
+> Vous pouvez me rembourser ? = Can you give me a refund?
+- Clothes have *une taille*. Shoes have *une pointure*.
+! "Better" is *meilleur*, never x{plus bon}: *ce pain est meilleur*. "More good" doesn't exist in French either.
+
+=== words
+# Food
+la viande = meat
+le poulet = chicken
+le poisson = fish
+l'œuf (m) = egg
+le fromage = cheese
+le beurre = butter
+le lait = milk
+le riz = rice
+les pâtes (f pl) = pasta
+la pomme = apple
+la pomme de terre = potato
+la tomate = tomato
+le légume = vegetable
+le fruit = fruit
+la salade = salad, lettuce
+la soupe = soup
+le sucre = sugar
+le sel = salt
+l'huile (f) = oil
+le thé = tea
+la bière = beer
+le jus = juice
+# Eating out
+le repas = meal
+le petit déjeuner = breakfast (*le déjeuner* in Québec)
+le menu = menu
+l'entrée (f) = starter
+le plat = dish, main course
+le dessert = dessert
+la boisson = drink
+l'addition (f) = bill
+le pourboire = tip
+boire = to drink
+commander = to order
+allergique à = allergic to
+# Shopping
+les courses (f pl) = groceries, shopping | Je fais les courses le samedi. = I do the groceries on Saturdays.
+l'épicerie (f) = grocery store
+la boulangerie = bakery
+la caisse = checkout
+le client = customer
+le sac = bag
+le vêtement = piece of clothing
+la robe = dress
+les chaussures (f pl) = shoes
+la taille = size
+le reçu = receipt
+la monnaie = change (coins)
+les espèces (f pl) = cash | Je paie en espèces. = I'm paying cash.
+en solde = on sale
+échanger = to exchange
+rembourser = to refund
+# How much
+beaucoup = a lot
+un peu = a little
+assez = enough
+trop = too, too much
+
+=== dialogue | Au marché | A customer buys fruit and cheese at the market. Follow the prices.
+M Vendeur: Bonjour, madame ! Vous désirez ? = Hello, ma'am! What would you like?
+F Cliente: Bonjour. Je voudrais un kilo de pommes, s'il vous plaît. = Hello. I'd like a kilo of apples, please.
+M Vendeur: Ces pommes rouges ou ces pommes vertes ? = These red apples or these green ones?
+F Cliente: Les rouges. C'est combien ? = The red ones. How much are they?
+M Vendeur: Quatre dollars cinquante le kilo. = Four fifty a kilo.
+F Cliente: D'accord. Et je prends aussi du fromage. = Okay. And I'll take some cheese too.
+M Vendeur: Un morceau comme ça ? = A piece like this?
+F Cliente: Non, c'est trop. Un peu moins, s'il vous plaît. = No, that's too much. A little less, please.
+M Vendeur: Voilà. Et avec ça ? = Here you go. Anything else?
+F Cliente: C'est tout, merci. Ça fait combien ? = That's all, thanks. How much is it?
+M Vendeur: Onze dollars vingt. Vous payez par carte ? = Eleven twenty. Are you paying by card?
+F Cliente: Non, en espèces. Voici quinze dollars. = No, cash. Here's fifteen dollars.
+M Vendeur: Et voici votre monnaie. Bonne journée ! = And here's your change. Have a good day!
+? How much cheese does she want? | Less than the piece he shows her | More than the piece he shows her | A whole kilo | None, it's too expensive
+w *C'est trop. Un peu moins.* She finds the piece too big, not the price too high.
+? How much change does she get? | $3.80 | $4.80 | $3.20 | $4.50
+w 15 minus 11.20. The $4.50 in the recording is the price of a kilo of apples.
+? Which apples does she buy? | The red ones | The green ones | Some of each | None
+w *Les rouges.* The adjective is enough, with no noun after it.
+
+=== questions
+1 recognize
+a Fill the gap: *Je bois … eau.* | *de l'* | *du* | *de la* | *des*
+w *Eau* starts with a vowel.
+b Which one means "I like cheese"? | *J'aime le fromage.* | *J'aime du fromage.* | *J'aime un fromage.* | *J'aime fromage.*
+w Verbs of liking take *le*, *la* or *les*.
+1 recall
+a I eat rice. = Je mange du riz.
+w English has no word there. French has *du*.
+b some meat = de la viande
+w Feminine: *de la*.
+1 transform
+a Make it negative: *Je mange de la viande.* = Je ne mange pas de viande.
+w After *pas*, just *de*.
+b Say you drink it: *J'aime le thé.* = Je bois du thé.
+w From the thing in general to some of it: *le* becomes *du*.
+1 fix
+a Je mange le poulet tous les jours. (some chicken, not a whole one) = Je mange du poulet tous les jours. | For "some", it's *du* and not *le* | *Poulet* is feminine | *Mange* should be *manges*
+w *Le poulet* would be one specific chicken, every single day.
+b J'aime du café. = J'aime le café. | Verbs of liking take *le*, *la* or *les* | *Café* is feminine | *Aime* should be *aimer*
+w You like the whole idea of coffee, not a portion of it.
+1 hear
+a Je prends du pain et de la salade.
+w *Du* for masculine, *de la* for feminine.
+b Elle n'achète pas de viande. ?? What do you learn about her? | she doesn't buy meat | she buys a lot of meat | she sells meat
+w *Pas de* is "no" or "not any".
+1 use
+a Say what you eat or drink in the morning: two things. = Le matin, je mange du pain et je bois du café. :: (mange|prends|bois) (du |de la |de l'|des |un |une )
+b Say one thing you like and one thing you never eat. = J'aime le poisson, mais je ne mange jamais de viande. :: (j'aime|j'adore) (le |la |l'|les ) && \b(ne |n')
+2 recognize
+a Which one is right? | *beaucoup de gens* | *beaucoup des gens* | *beaucoup gens* | *beaucoup les gens*
+w Every quantity word takes a plain *de*.
+b *Il y a trop de sel.* What's wrong with the soup? | It's too salty | It needs salt | It's too cold | There isn't enough of it
+w *Trop* is always more than you want.
+2 recall
+a a bottle of water = une bouteille d'eau
+w *De* shortens before *eau*.
+b a kilo of potatoes = un kilo de pommes de terre / un kilo de patates
+w Literally "apples of the earth". In Québec you'll also hear *patates*.
+2 transform
+a Add "a lot": *J'ai des questions.* = J'ai beaucoup de questions.
+w *Des* turns into *de* after *beaucoup*.
+b Add "a little": *Je voudrais du lait.* = Je voudrais un peu de lait.
+w *Du* turns into *de* after *un peu*.
+2 fix
+a Je voudrais un kilo des tomates. = Je voudrais un kilo de tomates. | After a quantity it's just *de* | *Tomates* should be singular | *Kilo* is feminine
+w It doesn't matter that there are several tomatoes.
+b Il y a assez chaises. = Il y a assez de chaises. | *Assez* needs *de* before a noun | *Il y a* should be *il y ont* | *Chaises* should be *chaise*
+w *Assez grand*, but *assez de chaises*.
+2 hear
+a Il n'y a plus de lait dans le frigo.
+w *Plus de* here means none left. You can tell from the *n'*.
+b Je voudrais un litre de lait et un paquet de pâtes. ?? What does he want? | milk and pasta | milk and potatoes | water and pasta
+w *Des pâtes* is pasta. *Une pomme de terre* is a potato.
+2 use
+a Write a shopping list with three quantities. = Un kilo de pommes, une bouteille d'huile et un paquet de riz. :: \b(de |d').*\b(de |d').*\b(de |d')
+b Say what there's too much of, or not enough of, where you live. = Il y a trop de voitures et pas assez de parcs. :: (trop|assez|beaucoup|peu) (de |d')
+3 recognize
+a The server asks *Sur place ou à emporter ?* What do they want to know? | if it's for here or to go | if you're paying by card or cash | if you want a table inside or outside | if you want a bag
+w *Emporter* is to take away with you.
+b You're in Montréal and a friend invites you to *souper*. When is it? | in the evening | at noon | in the morning | on the weekend
+w In Québec the evening meal is *le souper*. In France it's *le dîner*.
+3 recall
+a I'd like a coffee, please. (formal) = Je voudrais un café, s'il vous plaît. / J'aimerais un café, s'il vous plaît. / Un café, s'il vous plaît.
+w The polite pair: *je voudrais* and *s'il vous plaît*.
+b The bill, please. (formal, in France) = L'addition, s'il vous plaît. / La facture, s'il vous plaît.
+w In Québec you'd ask for *la facture*.
+3 transform
+a Make it polite: *Je veux le menu.* = Je voudrais le menu. / Je voudrais le menu, s'il vous plaît. / Est-ce que je peux avoir le menu ? / Est-ce que je peux avoir le menu, s'il vous plaît ?
+w One verb form makes the difference.
+b Ask politely, starting with *est-ce que je peux avoir*: *De l'eau !* = Est-ce que je peux avoir de l'eau ? / Est-ce que je peux avoir de l'eau, s'il vous plaît ?
+w Works for anything you want on the table.
+3 fix
+a Je voudrais commande un dessert. = Je voudrais commander un dessert. | After *je voudrais*, the verb stays in the infinitive | *Dessert* is feminine | *Voudrais* should be *veux*
+w Same rule as *je peux venir*.
+b Je suis allergique à les noix. = Je suis allergique aux noix. | *À* and *les* join into *aux* | *Noix* should be *noir* | *Suis* should be *ai*
+w *À* and *le* give *au*, *à* and *les* give *aux*.
+3 hear
+a Qu'est-ce que vous me conseillez ?
+w *Conseiller* is to recommend or advise.
+b Et comme boisson ? ?? What is the server asking? | what you want to drink | what you want for dessert | if you've finished
+w *Comme* here means "as": "and as a drink?"
+3 use
+a Order a dish and a drink, politely. = Bonjour, je voudrais le poulet avec du riz et un jus de pomme, s'il vous plaît. :: (je voudrais|j'aimerais|je vais prendre|je prends|je peux avoir) && s'il vous plait|merci
+b Ask a question about a dish before you order it. = Est-ce qu'il y a de la viande dans la soupe ? :: (est-ce qu|y a-t-il|qu'est-ce|quel|c'est|vous avez|avez-vous)
+4 recognize
+a Fill the gap: *… article est en solde.* | *Cet* | *Ce* | *Cette* | *Ces*
+w Masculine, and it starts with a vowel.
+b What does *ce soir* mean? | tonight | every evening | last night | in the evening, in general
+w *Le soir* is every evening. *Ce soir* is this one.
+4 recall
+a this week = cette semaine
+w *Semaine* is feminine.
+b these shoes = ces chaussures
+w *Ces* for both genders, "these" or "those".
+4 transform
+a Make it singular: *ces magasins* = ce magasin
+w Masculine, before a consonant.
+b Say it about a woman: *ce client* = cette cliente
+w Both words change.
+4 fix
+a Cet offre est valable demain. = Cette offre est valable demain. | *Offre* is feminine, so it's *cette* | *Offre* should be *offres* | *Valable* should come first
+w *Cet* is only for masculine nouns. You can't hear the difference.
+b Je voudrais ce article. = Je voudrais cet article. | *Article* is masculine and starts with a vowel | *Article* is feminine | *Voudrais* should be *voudrait*
+w *Ce* would bump into the a.
+4 hear
+a Ces chaussures sont trop petites. / Ses chaussures sont trop petites.
+w *Ces* (these) and *ses* (his, her) sound the same. Both are right here.
+b Cet après-midi, le magasin est fermé. ?? When is it closed? | this afternoon | every afternoon | this morning
+w *Cet après-midi* is today. *L'après-midi* would be every day.
+4 use
+a You're in a store. Ask to try something on, with *ce*, *cet*, *cette* or *ces*. = Est-ce que je peux essayer cette robe ? :: \b(ce|cet|cette|ces) \w+ && (essayer|voir|je peux)
+b Say what you're doing tonight or this week. = Ce soir, je fais les courses. :: (ce soir|cette semaine|cet apres-midi|ce matin|cette fin de semaine|ce week-end)
+5 recognize
+a What does *moins cher* mean? | cheaper | more expensive | too expensive | the most expensive
+w *Moins* is less, so "less expensive".
+b Which one is right? | *Ce pain est meilleur.* | *Ce pain est plus bon.* | *Ce pain est plus meilleur.* | *Ce pain est le bon plus.*
+w *Meilleur* already contains "more".
+5 recall
+a It's too expensive. = C'est trop cher.
+w No *de* before an adjective.
+b Do you have a smaller size? (formal) = Vous avez une taille plus petite ? / Avez-vous une taille plus petite ? / Est-ce que vous avez une taille plus petite ?
+w The comparison goes after the noun.
+5 transform
+a Compare them with *moins … que*: *Le bus coûte trois dollars.* *Le train coûte neuf dollars.* = Le bus est moins cher que le train. / Le bus coûte moins cher que le train.
+w *Moins cher que* is "cheaper than".
+b Say the opposite: *Cette chambre est plus grande.* = Cette chambre est plus petite. / Cette chambre est moins grande.
+w Change the adjective, or change *plus* to *moins*.
+5 fix
+a Ce restaurant est plus bon que l'autre. = Ce restaurant est meilleur que l'autre. | *Meilleur* takes the place of x{plus bon} | *Que* should be *de* | *L'autre* should be *autre*
+w Same idea as "gooder" in English.
+b Cette robe est trop de chère. = Cette robe est trop chère. | *Trop* takes *de* before a noun, not before an adjective | *Chère* should be *cher* | *Cette* should be *cet*
+w *Trop chère*, but *trop de sel*.
+5 hear
+a Vous payez par carte ou en espèces ?
+w You'll hear this at every checkout.
+b Ça fait vingt-trois dollars quarante. ?? How much is it? | $23.40 | $24.30 | $33.40 | $23.14
+w *Trois* then *quarante*. *Quatorze* would have an "orz" sound.
+5 use
+a Compare two stores or restaurants you know. = Le petit café est moins cher que le grand restaurant. :: (plus|moins|aussi|meilleur) .*\bqu(e|')
+b You're returning something. Say what's wrong and what you want. = Bonjour, cette robe est trop petite. Je voudrais une taille plus grande. :: (trop|probleme|pas|casse) && (je voudrais|j'aimerais|je peux|vous pouvez|rembours|echang)

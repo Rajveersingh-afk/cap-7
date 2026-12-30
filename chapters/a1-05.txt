@@ -1,0 +1,302 @@
+# A1 5 | Questions and negation | Les questions et la négation
+goal Say no, never and nothing, and ask any question three ways, from casual to formal.
+tef This chapter is speaking section A in miniature. You read an ad, phone the person who placed it, and ask about ten questions in five minutes. The ten questions in point 5 fit almost any ad.
+
+== 1 Not: ne … pas
+A negative wraps around the verb: *ne* before it, *pas* after it. *Ne* shortens to *n'* before a vowel.
+| Yes | No |
+| *Je comprends.* | *Je ne comprends pas.* |
+| *C'est loin.* | *Ce n'est pas loin.* |
+| *J'ai une voiture.* | *Je n'ai pas de voiture.* |
+| *Il y a des places.* | *Il n'y a pas de places.* |
+| *Je peux venir.* | *Je ne peux pas venir.* |
+- *Un*, *une* and *des* become *de* after *pas*. *Le*, *la* and *les* stay: *je n'aime pas le café*.
+- After *être*, nothing changes: *ce n'est pas un problème*.
+- With two verbs, the negative goes around the first one. To make an infinitive negative, both words go in front: *merci de ne pas fumer*.
+> Le chauffage n'est pas compris. = Heating isn't included.
+> Nous n'avons pas de stationnement. = We don't have parking.
+> Merci de ne pas fumer. = Thank you for not smoking.
+! In speech people drop *ne*: *je sais pas*, *c'est pas grave*. Listen for *pas*. When you write, always keep *ne*.
+
+== 2 Never, nothing, nobody, no longer
+Swap *pas* for another word and you get a whole family.
+| French | English | Hear it |
+| *ne … jamais* | never | *Il ne répond jamais.* |
+| *ne … rien* | nothing | *Je ne comprends rien.* |
+| *ne … personne* | nobody | *Je ne connais personne ici.* |
+| *ne … plus* | no longer, no more | *Elle ne travaille plus ici.* |
+| *ne … pas encore* | not yet | *Ce n'est pas encore prêt.* |
+| *ne … que* | only | *Il ne reste que deux places.* |
+*Rien* and *personne* can also start the sentence, and *ne* stays: *personne ne répond*, *rien n'est ouvert*.
+> Il n'y a plus de places. = There are no seats left.
+> Personne ne parle anglais ici. = Nobody speaks English here.
+> Je ne bois jamais de café le soir. = I never drink coffee in the evening.
+- Never add *pas* to these. *Je ne vois rien*, not x{je ne vois pas rien}.
+! *Ne … que* isn't negative. *Je n'ai que dix dollars* means you do have ten dollars. Notices love it: *l'offre n'est valable que le lundi* means Mondays only.
+! *Il n'y a plus de pain* is "there's no bread left". *Il y a plus de pain* is "there's more bread", often said with an s at the end: "pluss".
+
+== 3 Yes-or-no questions, three ways
+| How | Hear it | When |
+| Your voice goes up | *Vous avez des enfants ?* | everyday speech |
+| *Est-ce que* in front | *Est-ce que vous avez des enfants ?* | always safe, spoken or written |
+| Swap verb and pronoun | *Avez-vous des enfants ?* | formal and written |
+The swap needs a hyphen: *êtes-vous prêt ?* If the verb ends in a vowel, a t slips in before *il*, *elle* and *on*: *y a-t-il un ascenseur ?*, *parle-t-elle français ?*
+> Est-ce que le logement est meublé ? = Is the place furnished?
+> Avez-vous une pièce d'identité ? = Do you have ID?
+> Y a-t-il un ascenseur ? = Is there an elevator?
+- *Est-ce que* shortens before a vowel: *est-ce qu'il y a un ascenseur ?*
+- To say yes to a negative question, use *si*: *Tu n'as pas faim ? Si !*
+! Don't mix two ways. After *est-ce que*, the word order stays normal: *est-ce que vous avez*, never x{est-ce que avez-vous}.
+~ In casual Québec speech, a *-tu* after the verb makes a question: *c'est-tu loin ?*, *ça va-tu ?* It has nothing to do with *tu*. Understand it, but don't use it in the exam.
+
+== 4 Question words
+| French | English | Hear it |
+| *qui* | who | *Qui est le propriétaire ?* |
+| *que*, *quoi* | what | *Que faites-vous ?*, *Tu fais quoi ?* |
+| *où* | where | *Où se trouve la station ?* |
+| *quand* | when | *Quand est-ce que c'est libre ?* |
+| *comment* | how | *Comment est le quartier ?* |
+| *pourquoi* | why | *Pourquoi est-ce que vous partez ?* |
+| *combien* | how much, how many | *Combien de chambres ?* |
+The same three ways work here: *Où habitez-vous ?*, *Où est-ce que vous habitez ?*, *Vous habitez où ?*
+> Où est-ce que je peux stationner ? = Where can I park?
+> Quand est-ce que le cours commence ? = When does the course start?
+> Combien de personnes travaillent ici ? = How many people work here?
+> Qu'est-ce que vous cherchez ? = What are you looking for?
+- *Combien* takes *de* before a noun: *combien de temps*, *combien d'heures*.
+- "Because" is *parce que*: *Pourquoi ? Parce que c'est moins cher.*
+! *Que* can't go at the end. There it turns into *quoi*: *tu cherches quoi ?*
+
+== 5 Quel, and ten questions for the phone
+| | Masculine | Feminine |
+| One | *Quel est le loyer ?* | *Quelle est l'adresse ?* |
+| Several | *Quels sont les horaires ?* | *Quelles sont les conditions ?* |
+All four sound the same. Use *quel* to ask "what" or "which" about a noun. For the exam's phone call, learn these ten by heart and change the details to fit the ad.
+> Quel est le prix, s'il vous plaît ? = What's the price, please?
+> Qu'est-ce qui est compris dans le prix ? = What's included in the price?
+> Où est-ce que ça se trouve exactement ? = Where is it exactly?
+> C'est disponible à partir de quand ? = When is it available from?
+> Quels sont les horaires ? = What are the hours?
+> Combien de temps est-ce que ça dure ? = How long does it last?
+> Est-ce qu'il faut réserver ? = Do I need to book?
+> Est-ce qu'il y a des frais en plus ? = Are there any extra fees?
+> Quels documents est-ce que je dois apporter ? = What documents do I need to bring?
+> Est-ce que je peux venir voir avant ? = Can I come and see it first?
+! "What is the price?" is *quel est le prix ?*, never x{qu'est-ce que le prix ?}.
+! One-word questions sound rude to a stranger. Not *Combien ?* but *Quel est le prix, s'il vous plaît ?*
+
+=== words
+# Question words
+qui = who
+quoi = what (after the verb)
+où = where
+quand = when
+comment = how
+pourquoi = why
+parce que = because
+combien = how much, how many
+quel, quelle = which, what
+# Saying no
+jamais = never
+rien = nothing
+personne = nobody
+pas encore = not yet
+pas du tout = not at all | Ce n'est pas du tout cher. = It's not at all expensive.
+seulement = only
+si = yes (to a negative question)
+moi non plus = me neither | Je n'aime pas ça. Moi non plus. = I don't like that. Me neither.
+tant pis = too bad, never mind
+# Asking about a place or a service
+le propriétaire = owner, landlord
+le locataire = tenant
+le bail = lease
+le dépôt = deposit
+l'ascenseur (m) = elevator
+l'électricité (f) = electricity
+meublé, meublée = furnished
+compris, comprise = included
+disponible = available
+visiter = to visit, to view (a place)
+réserver = to book
+durer = to last | Le cours dure deux heures. = The class lasts two hours.
+coûter = to cost
+apporter = to bring
+les horaires (m pl) = hours, schedule
+le renseignement = piece of information
+le document = document
+la condition = condition
+à partir de = from, starting
+encore = still, again | L'appartement est encore libre ? = Is the apartment still available?
+exactement = exactly
+# On the phone
+Allô ? = Hello? (on the phone)
+Je vous appelle pour l'annonce. = I'm calling about the ad.
+Un instant, s'il vous plaît. = One moment, please.
+C'est de la part de qui ? = Who's calling?
+Je peux laisser un message ? = Can I leave a message?
+C'est noté. = I've written it down.
+Bonne journée ! = Have a good day!
+
+=== dialogue | Au téléphone | Sofia calls about an apartment she saw online. This is what speaking section A sounds like when it goes well.
+M Propriétaire: Allô ? = Hello?
+F Sofia: Bonjour, monsieur. Je vous appelle pour l'annonce. Est-ce que l'appartement est encore libre ? = Hello, sir. I'm calling about the ad. Is the apartment still available?
+M Propriétaire: Oui, il est libre le premier mars. = Yes, it's free on March 1.
+F Sofia: Très bien. Quel est le loyer, s'il vous plaît ? = Great. What's the rent, please?
+M Propriétaire: 1 750 dollars par mois. ~~ Mille sept cent cinquante dollars par mois. = $1,750 a month.
+F Sofia: Et qu'est-ce qui est compris ? = And what's included?
+M Propriétaire: L'eau et le chauffage. L'électricité n'est pas comprise. = Water and heating. Electricity isn't included.
+F Sofia: D'accord. Y a-t-il un ascenseur ? = Okay. Is there an elevator?
+M Propriétaire: Non, il n'y a pas d'ascenseur, mais il n'y a que deux étages. = No, there's no elevator, but there are only two floors.
+F Sofia: Est-ce que je peux visiter samedi ? = Can I see it on Saturday?
+M Propriétaire: Samedi, je ne peux pas. Dimanche à dix heures ? = I can't on Saturday. Sunday at ten?
+F Sofia: Parfait. Quelle est l'adresse exacte ? = Perfect. What's the exact address?
+M Propriétaire: 24, rue des Érables. ~~ Vingt-quatre, rue des Érables. = 24 Érables Street.
+F Sofia: C'est noté. Merci beaucoup, monsieur. À dimanche ! = I've written it down. Thank you very much, sir. See you Sunday!
+? What isn't included in the rent? | Electricity | Water | Heating | Everything is included
+w *L'électricité n'est pas comprise.* Water and heating are.
+? What does the owner say about the building? | It has only two floors | It has an elevator | It's brand new | It has parking
+w *Il n'y a que deux étages*: *ne … que* means "only".
+? When will Sofia see the apartment? | Sunday at ten | Saturday at ten | March 1 | Sunday at two
+w She asks for Saturday. He says *je ne peux pas* and offers Sunday.
+
+=== questions
+1 recognize
+a Which one means "There's no parking"? | *Il n'y a pas de stationnement.* | *Il n'y a pas un stationnement.* | *Il n'y a pas le stationnement.* | *Il n'a pas de stationnement.*
+w *De* after *pas*, and *y* has to stay. The last one means "he has no parking".
+b Which one is right? | *Je ne peux pas venir.* | *Je ne peux venir pas.* | *Je pas ne peux venir.* | *Je ne pas peux venir.*
+w With two verbs, the negative goes around the first.
+1 recall
+a I don't understand. = Je ne comprends pas.
+w The sentence that saves every conversation.
+b It's not far. = Ce n'est pas loin.
+w *C'est* opens up: *ce n'est pas*.
+1 transform
+a Make it negative: *J'ai une voiture.* = Je n'ai pas de voiture. / Je n'ai pas de voitures.
+w *Une* becomes *de*.
+b Make it negative: *L'eau est comprise.* = L'eau n'est pas comprise.
+w *Ne* shortens to *n'* before *est*.
+1 fix
+a Je n'ai pas une question. = Je n'ai pas de question. / Je n'ai pas de questions. | After *pas*, *un*, *une* and *des* become *de* | *Question* is masculine | *Pas* should come before *ai*
+w The exception is *être*: *ce n'est pas une question*.
+b Nous avons pas de place. = Nous n'avons pas de place. / Nous n'avons pas de places. | In writing, *ne* can't be left out | *De place* should be *une place* | *Avons* should be *avez*
+w You'll hear it without *ne* all the time. The writing test still wants it.
+1 hear
+a Le chauffage n'est pas compris.
+w You hear a small n before *est*. That and *pas* are all the warning you get.
+b C'est pas grave. ?? How do you write this in full? | *Ce n'est pas grave.* | *C'est ne pas grave.* | *Ce pas est grave.*
+w It means "it doesn't matter". In speech the *n'* disappears.
+1 use
+a Say two things you don't have. = Je n'ai pas de voiture et je n'ai pas d'enfants. :: n'ai pas (de |d')
+b Say something you don't like. = Je n'aime pas le froid. :: n'aime pas \w+
+2 recognize
+a What does *Il ne reste que deux places* mean? | There are only two seats left | There aren't two seats left | There are more than two seats left | Two people are staying
+w *Ne … que* is "only". There's still room for two.
+b What does *Elle ne travaille plus ici* mean? | She doesn't work here any more | She works here more often | She doesn't work here yet | She has never worked here
+w *Ne … plus* is "no longer".
+2 recall
+a He never answers. = Il ne répond jamais.
+w *Jamais* takes the place of *pas*.
+b Nobody is ready. = Personne n'est prêt.
+w *Personne* starts the sentence and *n'* stays.
+2 transform
+a Say the opposite, with *jamais*: *Il est toujours en retard.* = Il n'est jamais en retard.
+w *Toujours* (always) disappears, and *ne … jamais* wraps the verb.
+b Say it isn't true any more: *J'habite à Toronto.* = Je n'habite plus à Toronto.
+w *Ne … plus* around the verb.
+2 fix
+a Je ne comprends pas rien. = Je ne comprends rien. | *Rien* already makes it negative, so *pas* goes | *Rien* should come first | *Comprends* should be *comprend*
+w One negative word is enough.
+b Personne répond au téléphone. = Personne ne répond au téléphone. | *Personne* still needs *ne* before the verb | *Répond* should be *répondent* | *Personne* needs *une*
+w Without *ne*, a reader expects *une personne*, which means the opposite.
+2 hear
+a Il n'y a plus de places.
+w No s at the end of *plus* here: nothing left.
+b Je n'ai que dix dollars. ?? How much money does he have? | ten dollars | none | more than ten dollars
+w *Ne … que* means only. He has ten.
+2 use
+a Say something you never do. = Je ne mange jamais le matin. :: \bn(e |') ?.*jamais
+b Say something you don't do any more. = Je ne fume plus. :: \bn(e |') ?.*plus
+3 recognize
+a Which question is the most formal? | *Avez-vous des questions ?* | *Vous avez des questions ?* | *Est-ce que tu as des questions ?* | *T'as des questions ?*
+w The swap is the formal, written way.
+b Someone asks *Vous n'avez pas faim ?* You are hungry. What do you say? | *Si !* | *Oui !* | *Non !* | *Jamais !*
+w *Si* contradicts a negative question.
+3 recall
+a Is the apartment furnished? (with *est-ce que*) = Est-ce que l'appartement est meublé ? / Est-ce que le logement est meublé ?
+w *Est-ce que*, then a normal sentence.
+b Do you have ID? (formal, swap verb and pronoun) = Avez-vous une pièce d'identité ?
+w Verb, hyphen, pronoun.
+3 transform
+a Add *est-ce que*: *Il y a un ascenseur.* = Est-ce qu'il y a un ascenseur ?
+w *Que* loses its e before *il*.
+b Swap the verb and the pronoun: *Vous parlez anglais ?* = Parlez-vous anglais ?
+w Don't forget the hyphen.
+3 fix
+a Est-ce que avez-vous un document ? = Est-ce que vous avez un document ? / Avez-vous un document ? | *Est-ce que* keeps the normal word order | *Document* is feminine | *Que* should be *quoi*
+w Two ways of asking, mixed together. Pick one.
+b Y a il un parc ici ? = Y a-t-il un parc ici ? / Est-ce qu'il y a un parc ici ? | A t slips in between two vowels | *Il* should be *ils* | *Parc* is feminine
+w The t is only there for the sound.
+3 hear
+a Est-ce que vous êtes disponible ?
+w You hear a z between *vous* and *êtes*.
+b Y a-t-il des frais ?
+w Three short sounds at the start: "ya-teel".
+3 use
+a Ask a landlord a yes-or-no question with *est-ce que*. = Est-ce que le chauffage est compris ? :: est-ce qu(e|') ?\w+
+b Ask one the formal way, by swapping the verb and the pronoun. = Y a-t-il un ascenseur ? :: \w+-(t-)?(vous|il|elle|on|ils|elles|tu|nous|je)\b
+4 recognize
+a Which question gets the answer *Parce que c'est moins cher*? | *Pourquoi est-ce que vous partez ?* | *Comment est-ce que vous partez ?* | *Quand est-ce que vous partez ?* | *Où est-ce que vous partez ?*
+w *Parce que* always answers *pourquoi*.
+b Which one asks for a number? | *Combien de chambres ?* | *Comment est la chambre ?* | *Quelle chambre ?* | *Où est la chambre ?*
+w *Combien* and *comment* start the same way, so listen to the end.
+4 recall
+a When does it start? (with *est-ce que*) = Quand est-ce que ça commence ?
+w Question word, *est-ce que*, then a normal sentence.
+b Where do you live? (formal, swap verb and pronoun) = Où habitez-vous ?
+w Question word, verb, hyphen, pronoun.
+4 transform
+a Ask the question this sentence answers, with *où* and *est-ce que*: *Elle travaille à Montréal.* = Où est-ce qu'elle travaille ?
+w The place disappears and *où* takes its job.
+b Ask the question this sentence answers, with *quand* and *est-ce que*: *Le cours commence demain.* = Quand est-ce que le cours commence ? / Quand est-ce qu'il commence ?
+w The time disappears and *quand* takes its job.
+4 fix
+a Combien chambres est-ce qu'il y a ? = Combien de chambres est-ce qu'il y a ? | *Combien* needs *de* before a noun | *Chambres* should be singular | *Il y a* should be *il a*
+w *Combien de chambres*, *combien d'étages*, *combien de temps*.
+b Que tu cherches ? = Qu'est-ce que tu cherches ? / Que cherches-tu ? / Tu cherches quoi ? | *Que* needs *est-ce que* or a swap after it | *Cherches* should be *cherche* | *Que* should be *qui*
+w *Qu'est-ce que* is *que* and *est-ce que* put together.
+4 hear
+a Pourquoi est-ce que vous partez ?
+w *Est-ce que* is said in one breath: "ess-kuh".
+b Quand est-ce que vous venez ? ?? What does she want to know? | when you're coming | how you're coming | why you're coming
+w You hear a t between *quand* and *est-ce*.
+4 use
+a Ask a friend two questions about their weekend, with two different question words. = Qu'est-ce que tu fais samedi ? Qui vient avec toi ? :: \?.*\b(ou|quand|qui|comment|pourquoi|combien|qu|que|quoi|quel|quelle)\b
+b Say why you're learning French, with *parce que*. = J'apprends le français parce que je veux rester au Canada. :: parce qu
+5 recognize
+a Fill the gap: *… sont les horaires ?* | *Quels* | *Quel* | *Quelle* | *Qu'est-ce que*
+w *Horaires* is masculine plural.
+b You've just asked the price on the phone. Which question fits best next? | *Qu'est-ce qui est compris dans le prix ?* | *Tu veux combien ?* | *Pourquoi ?* | *C'est trop cher, non ?*
+w Formal, a full sentence, and it gets you new information. That's what section A is marked on.
+5 recall
+a What's the address? = Quelle est l'adresse ?
+w *Adresse* is feminine: *quelle*.
+b What's the price, please? (formal) = Quel est le prix, s'il vous plaît ?
+w "What" and a noun: *quel est*.
+5 transform
+a Make it plural: *Quelle est la condition ?* = Quelles sont les conditions ?
+w All four words change, and only two of them sound different.
+b Turn it into a full, polite question: *Le loyer ?* = Quel est le loyer, s'il vous plaît ? / Quel est le loyer ? / Le loyer est de combien, s'il vous plaît ?
+w From one word to a question you can ask a stranger.
+5 fix
+a Quel est l'adresse ? = Quelle est l'adresse ? | *Adresse* is feminine | *Est* should be *a* | *Quel* should be *que*
+w You can't hear the mistake, but you can see it.
+b Qu'est-ce que le prix ? (asking how much) = Quel est le prix ? / Quel est le prix, s'il vous plaît ? / C'est quoi le prix ? | To ask "what" about a noun, use *quel est* | *Prix* is feminine | *Le* should be *un*
+w *Qu'est-ce que* needs a verb after it: *qu'est-ce que vous cherchez ?*
+5 hear
+a Quels documents est-ce que je dois apporter ?
+w One of the ten questions. It works for a class, a job, a lease or a gym.
+b C'est disponible à partir de quand ? ?? What is she asking? | when it becomes available | how long it lasts | how much it costs
+w *À partir de* is "from", and *de quand* is "from when".
+5 use
+a You phone about a used car. Ask the price and one more thing. = Bonjour, quel est le prix de la voiture ? Est-ce que je peux venir voir la voiture demain ? :: (quel|combien) && \?.*\w
+b You phone about a French course. Ask about the hours and about what's included. = Quels sont les horaires ? Qu'est-ce qui est compris dans le prix ? :: (horaire|heure|quand|jour) && (compris|inclu)

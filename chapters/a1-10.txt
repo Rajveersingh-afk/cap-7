@@ -1,0 +1,300 @@
+# A1 10 | Daily life and plans | Le quotidien et les projets
+goal Tell someone about your day in order, say what you've just done and what you're going to do, and invite, accept, refuse or insist.
+tef Speaking section B gives you ten minutes to talk a friend into something. It starts here, with an invitation, an excuse and an answer to the excuse. The words that put events in order are the backbone of writing section A.
+
+== 1 Verbs you do to yourself
+Some verbs carry an extra pronoun that points back at the subject: *je me lève* is literally "I raise myself", which means "I get up".
+| Who | *se lever* (get up) | *s'habiller* (get dressed) |
+| *je* | *je me lève* | *je m'habille* |
+| *tu* | *tu te lèves* | *tu t'habilles* |
+| *il, elle, on* | *il se lève* | *elle s'habille* |
+| *nous* | *nous nous levons* | *nous nous habillons* |
+| *vous* | *vous vous levez* | *vous vous habillez* |
+| *ils, elles* | *ils se lèvent* | *ils s'habillent* |
+Take the pronoun away and the meaning changes: *je me lave* is "I wash", *je lave la voiture* is "I wash the car". In the negative, *ne* goes in front of the pronoun: *je ne me lève pas tôt*.
+> Je me réveille à six heures et je me lève à six heures et quart. = I wake up at six and get up at quarter past.
+> Elle se couche tard. = She goes to bed late.
+> Le bureau se trouve au bout de la rue. = The office is at the end of the street.
+> On se dépêche ! = Let's hurry!
+- Others you'll meet soon: *se tromper* (make a mistake), *s'inscrire* (sign up), *se reposer* (rest), *s'occuper de* (take care of).
+! Parts of the body take *les*, because the pronoun already says whose they are: *je me brosse les dents*, not x{mes dents}.
+
+== 2 What's going to happen
+*Aller* and an infinitive is "going to". It covers nearly everything you need to say about the future at this level.
+| Who | Hear it | English |
+| *je* | *je vais partir* | I'm going to leave |
+| *tu* | *tu vas voir* | you'll see |
+| *il, elle, on* | *il va pleuvoir* | it's going to rain |
+| *nous* | *nous allons déménager* | we're going to move |
+| *vous* | *vous allez recevoir* | you're going to get |
+| *ils, elles* | *ils vont arriver* | they're going to arrive |
+The negative goes around *aller*: *je ne vais pas partir*. The extra pronoun stays with the infinitive: *je vais me reposer*, *elle va s'inscrire*.
+> Je vais passer l'examen en juin. = I'm going to take the exam in June.
+> Vous allez recevoir une confirmation par courriel. = You're going to get a confirmation by email.
+> Nous n'allons pas déménager cette année. = We're not going to move this year.
+- Time words that go with it: *demain*, *bientôt*, *dans trois jours*, *la semaine prochaine*, *le mois prochain*.
+! *Passer un examen* is to take it, not to pass it. To pass is *réussir un examen*.
+
+== 3 What just happened, what's happening now
+| Pattern | English | Hear it |
+| *venir de* + infinitive | have just | *Je viens de finir.* |
+| *être en train de* + infinitive | be busy doing | *Je suis en train de manger.* |
+| *aller* + infinitive | going to | *Je vais manger.* |
+*Venir de* stays in the present, even though it's about the past.
+|| *je viens d'arriver* | *tu viens d'arriver* | *il vient d'arriver* | *nous venons d'arriver* | *vous venez d'arriver* | *ils viennent d'arriver* |
+> Le bus vient de partir. = The bus has just left.
+> Nous venons d'emménager. = We've just moved in.
+> Elle est en train de parler au téléphone. = She's on the phone right now.
+- The plain present is still the normal way to say "I'm eating": *je mange*. Keep *en train de* for "right now, don't disturb me".
+! Look at what follows *venir de*. A place means "from": *je viens de Toronto*. A verb means "just": *je viens de manger*.
+
+== 4 Putting things in order
+| French | English | Hear it |
+| *d'abord* | first | *D'abord, je prends un café.* |
+| *puis*, *ensuite* | then | *Puis je lis mes courriels.* |
+| *après* | after | *après le travail* |
+| *avant de* + infinitive | before doing | *avant de partir* |
+| *pendant que* + sentence | while | *pendant que je cuisine* |
+| *enfin* | finally | *Enfin, je me couche.* |
+| *d'habitude* | usually | *D'habitude, je mange à midi.* |
+> D'abord, je me lave, puis je m'habille et je prends le petit déjeuner. = First I wash, then I get dressed and have breakfast.
+> Avant de sortir, vérifiez l'adresse. = Before going out, check the address.
+> J'écoute la radio pendant que je cuisine. = I listen to the radio while I cook.
+- Before a noun, *avant* and *pendant* stand alone: *avant le départ*, *pendant la réunion*.
+! "Before eating" is *avant de manger*, with an infinitive. "After eating" works differently and waits until B1. Until then, use a noun: *après le repas*.
+
+== 5 Inviting, accepting, refusing, insisting
+| To do this | Say |
+| invite | *Ça te dit de venir ?*, *Tu veux venir ?*, *On pourrait manger ensemble.* |
+| accept | *Avec plaisir !*, *Bonne idée !*, *Ça marche.* |
+| refuse nicely | *C'est gentil, mais je ne peux pas.*, *Désolé, je suis déjà pris.* |
+| put it off | *Une autre fois, peut-être ?*, *Ça dépend.* |
+| insist | *Allez, viens !*, *Tu vas adorer !* |
+In speaking section B, your friend always finds a reason to say no. Have an answer ready for each one.
+| Your friend says | You say |
+| *C'est trop cher.* | *Mais non, il y a une réduction !* |
+| *Je n'ai pas le temps.* | *Ça dure seulement une heure.* |
+| *C'est trop loin.* | *On peut prendre ma voiture.* |
+| *Je ne connais personne.* | *Je vais être là, et les gens sont sympas.* |
+> Ça te dit d'aller au cinéma ce soir ? = Do you feel like going to the movies tonight?
+> Avec plaisir ! À quelle heure ? = I'd love to! What time?
+> C'est gentil, mais je suis déjà pris. = That's kind, but I already have plans. (a man speaking)
+! Use *tu* all the way through with a friend. *S'il vous plaît* in the middle of section B is a slip the examiner will notice.
+~ In Québec you'll hear *ça me tente* (I feel like it) and *c'est le fun* (it's fun).
+
+=== words
+# Your day
+se réveiller = to wake up
+se lever = to get up
+se laver = to wash
+la douche = shower
+s'habiller = to get dressed
+se brosser les dents = to brush your teeth
+se dépêcher = to hurry
+se reposer = to rest
+se coucher = to go to bed
+rentrer = to go home, to get back | Je rentre à dix-huit heures. = I get home at 6 p.m.
+cuisiner = to cook
+nettoyer = to clean
+la vaisselle = dishes
+le ménage = housework
+la lessive = laundry
+# Plans
+le projet = plan, project
+l'examen (m) = exam
+passer un examen = to take an exam
+recevoir = to receive, to get
+voir = to see
+s'inscrire = to sign up
+la pluie = rain
+la météo = weather forecast
+la fête = party
+le cinéma = movie theatre, movies
+la randonnée = hike
+marcher = to walk
+le lac = lake
+la plage = beach
+le match = game, match
+# In order
+d'abord = first
+ensuite = then, next
+puis = then
+après = after
+avant = before
+enfin = finally
+d'habitude = usually
+déjà = already
+presque = almost
+ensemble = together | On mange ensemble ? = Shall we eat together?
+# Saying yes, no and maybe
+occupé, occupée = busy
+avec plaisir = with pleasure
+volontiers = gladly
+bonne idée = good idea
+désolé, désolée = sorry
+peut-être = maybe
+une autre fois = another time
+ça marche = that works
+ça dépend = it depends
+j'ai hâte = I can't wait
+
+=== dialogue | Une invitation | Camille calls Hugo with a plan for Saturday. Listen to how she answers each of his excuses.
+F Camille: Salut Hugo ! Qu'est-ce que tu es en train de faire ? = Hi Hugo! What are you doing right now?
+M Hugo: Rien de spécial. Je viens de rentrer du travail. = Nothing special. I've just got home from work.
+F Camille: Écoute, samedi, on va faire une randonnée avec Zoé. Ça te dit ? = Listen, on Saturday we're going on a hike with Zoé. Are you interested?
+M Hugo: Samedi ? Je ne sais pas. Je dois faire les courses. = Saturday? I don't know. I have to do the groceries.
+F Camille: Tu peux faire ça dimanche ! On part à neuf heures et on rentre vers seize heures. = You can do that on Sunday! We leave at nine and we're back around four.
+M Hugo: Neuf heures ! Mais le samedi, je me lève à dix heures ! = Nine! But I get up at ten on Saturdays!
+F Camille: Allez, tu vas adorer. La vue est magnifique et il va faire beau. = Come on, you'll love it. The view is gorgeous and the weather's going to be nice.
+M Hugo: Et c'est loin ? = Is it far?
+F Camille: Non, une heure en voiture. D'abord on marche, ensuite on mange au bord du lac. = No, an hour by car. First we walk, then we eat by the lake.
+M Hugo: Bon, d'accord. Qu'est-ce que j'apporte ? = Okay, fine. What do I bring?
+F Camille: De l'eau et un sandwich. Et ne te couche pas trop tard vendredi ! = Water and a sandwich. And don't go to bed too late on Friday!
+? What's Hugo's first excuse? | He has to do the groceries | He's sick | He has no car | He works on Saturdays
+w *Je dois faire les courses.* Getting up early is his second one.
+? How long will they be gone? | About seven hours | About four hours | One hour | Two days
+w From *neuf heures* to *seize heures*. The one hour is the drive.
+? What will they do by the lake? | Eat | Swim | Sleep | Walk
+w *D'abord on marche, ensuite on mange au bord du lac.* The order words give you the answer.
+
+=== questions
+1 recognize
+a What does *Je me lave* mean? | I wash myself | I wash the car | Someone washes me | I'm washing it
+w *Me* points back at *je*.
+b Fill the gap: *Nous … levons à sept heures.* | *nous* | *se* | *vous* | *me*
+w It looks odd, but *nous nous levons* is right.
+1 recall
+a I get up at six o'clock. = Je me lève à six heures.
+w *Me* before the verb, and è because the ending is silent.
+b She goes to bed late. = Elle se couche tard.
+w *Tard* is late by the clock. *En retard* is late for something.
+1 transform
+a Make it negative: *Je me lève tôt.* = Je ne me lève pas tôt.
+w *Ne* goes before *me*, *pas* goes after the verb.
+b Say it about *vous*: *Tu te reposes le dimanche ?* = Vous vous reposez le dimanche ?
+w *Te* becomes *vous* too.
+1 fix
+a Je me brosse mes dents. = Je me brosse les dents. | *Me* already says whose teeth they are | *Dents* should be *dent* | *Brosse* should be *brosser*
+w Same as *elle a les yeux bleus*.
+b Il me couche à minuit. (he goes to bed) = Il se couche à minuit. | With *il*, the pronoun is *se* | *Couche* should be *couches* | *À minuit* should come first
+w *Il me couche* would mean "he puts me to bed".
+1 hear
+a On se dépêche, le bus arrive !
+w *On se dépêche* is how friends say "let's hurry".
+b Ils se réveillent tard le dimanche. ?? What do they do on Sundays? | wake up late | go to bed late | get home late
+w *Se réveiller* is wake up, *se coucher* is go to bed.
+1 use
+a Describe your morning with three of these verbs. = Je me réveille à sept heures, je me lave et je m'habille. :: \b(me |m').*\b(me |m').*\b(me |m')
+b Say what time you go to bed during the week, and on weekends. = En semaine, je me couche à vingt-trois heures. Le samedi, je me couche plus tard. :: couche .*(heure|minuit|tard|tot)
+2 recognize
+a What does *Je vais passer l'examen* mean? | I'm going to take the exam | I'm going to pass the exam | I've just taken the exam | I'm walking past the exam room
+w *Passer un examen* is only taking it. Passing is *réussir*.
+b Which one is right? | *Je ne vais pas venir.* | *Je ne vais venir pas.* | *Je vais pas ne venir.* | *Je ne pas vais venir.*
+w The negative goes around *aller*.
+2 recall
+a It's going to rain. = Il va pleuvoir.
+w *Il* for the weather, as in *il fait froid*.
+b We're going to move. (to a new home, with *nous*) = Nous allons déménager.
+w *Déménager* is for homes. *Bouger* is for your body.
+2 transform
+a Say it's going to happen: *Je travaille demain.* = Je vais travailler demain.
+w *Aller* in the present, then the infinitive.
+b Say it's going to happen: *Elle se repose.* = Elle va se reposer.
+w *Se* stays with *reposer*.
+2 fix
+a Nous allons mangeons ensemble. = Nous allons manger ensemble. | After *aller*, the verb stays in the infinitive | *Allons* should be *allez* | *Ensemble* should be *ensembles*
+w Only the first verb changes.
+b Je vais me inscrire lundi. = Je vais m'inscrire lundi. | *Me* becomes *m'* before a vowel | *Inscrire* should be *inscris* | *Lundi* needs *en*
+w Same as *je m'appelle*.
+2 hear
+a Vous allez recevoir un courriel demain.
+w *Recevoir* has a soft c, because e follows it.
+b Elle ne va pas venir à la fête. ?? Is she coming to the party? | no | yes | she's already there
+w *Ne va pas*: it isn't going to happen.
+2 use
+a Say two things you're going to do this weekend. = Samedi, je vais cuisiner et dimanche, je vais me reposer. :: (je vais|on va|nous allons) \w+
+b Say one thing you're not going to do this year. = Cette année, je ne vais pas déménager. :: (ne vais pas|n'allons pas|ne va pas) \w+
+3 recognize
+a *Le bus vient de partir.* What do you do? | wait for the next one | get on quickly | get off here | run, because it's arriving
+w It has just left.
+b What does *Je viens de Toronto* mean? | I'm from Toronto | I'm going to Toronto | I've just called Toronto | I live near Toronto
+w *Venir de* and a place: where you come from.
+3 recall
+a I've just finished. = Je viens de finir. / Je viens de terminer.
+w Present tense in French for something that's already over.
+b She's eating right now. (with *en train de*) = Elle est en train de manger.
+w *Être en train de* has nothing to do with trains.
+3 transform
+a Say it has just happened: *Ils arrivent.* = Ils viennent d'arriver.
+w *De* shortens before *arriver*.
+b Say it's happening right now, with *en train de*: *Nous travaillons.* = Nous sommes en train de travailler.
+w *Être* changes with the person, *en train de* never does.
+3 fix
+a Je viens de parlé avec Marc. = Je viens de parler avec Marc. | After *de*, the verb stays in the infinitive | *Viens* should be *vient* | *Avec* should be *à*
+w *Parler* and *parlé* sound the same. Only the writing shows the mistake.
+b Elle vient de appeler. = Elle vient d'appeler. | *De* becomes *d'* before a vowel | *Appeler* should be *appelle* | *Vient* should be *viens*
+w Two vowels never bump: *d'appeler*, *d'arriver*, *d'acheter*.
+3 hear
+a Nous venons d'emménager dans le quartier.
+w *Emménager* is move in. *Déménager* is move out, or move in general.
+b Il est en train de dormir. ?? What is he doing? | sleeping | taking the train | going out
+w *En train de* and a verb: he's in the middle of it.
+3 use
+a Say what you've just done. = Je viens de manger. :: viens d(e |')
+b Say what you're doing right now, with *en train de*. = Je suis en train d'apprendre le français. :: en train d(e |')
+4 recognize
+a Which word starts a list of steps? | *d'abord* | *ensuite* | *enfin* | *puis*
+w First *d'abord*, then *puis* or *ensuite*, last *enfin*.
+b Fill the gap: *Avant … partir, je ferme la porte.* | *de* | *à* | *que* | *du*
+w Before a verb, *avant* needs *de*.
+4 recall
+a before eating = avant de manger
+w *De* and an infinitive.
+b after work = après le travail
+w With a noun, there's nothing in between.
+4 transform
+a Replace the noun with the verb *partir*: *avant le départ* = avant de partir
+w Noun: *avant le départ*. Verb: *avant de partir*.
+b Make it the first step, starting with "first": *Je prends une douche.* = D'abord, je prends une douche.
+w *D'abord* opens the sentence, with a comma after it.
+4 fix
+a Avant je mange, je me lave les mains. = Avant de manger, je me lave les mains. | Before a verb, *avant* needs *de* and the infinitive | *Les mains* should be *mes mains* | *Avant* should be *devant*
+w English says "before I eat". The easy French way is "before eating".
+b Pendant je travaille, j'écoute la radio. = Pendant que je travaille, j'écoute la radio. / Quand je travaille, j'écoute la radio. | Before a whole sentence, *pendant* needs *que* | *Pendant* should be *dans* | *Travaille* should be *travailler*
+w *Pendant la réunion*, but *pendant que je travaille*.
+4 hear
+a D'abord, je me lave, puis je m'habille.
+w Two steps, two pronouns.
+b Je mange avant de sortir. ?? What does she do first? | eat | go out | both at once
+w *Avant de sortir*: going out comes second.
+4 use
+a Describe your evening in three steps, with *d'abord*, *puis* and *enfin*. = D'abord, je cuisine, puis je fais la vaisselle. Enfin, je regarde un film. :: d'abord && (puis|ensuite|apres) && (enfin|finalement)
+b Say what you do before going to bed. = Avant de me coucher, je lis un peu. :: avant d(e |')
+5 recognize
+a Which one turns down an invitation politely? | *C'est gentil, mais je ne peux pas.* | *Non, je ne veux pas.* | *Avec plaisir !* | *Ça marche.*
+w Thank first, then refuse.
+b Your friend says *C'est trop loin.* Which answer keeps trying? | *On peut prendre ma voiture !* | *C'est vrai, tant pis.* | *Je ne sais pas.* | *Bonne journée !*
+w Take the objection seriously and solve it. That's what section B is marked on.
+5 recall
+a Do you want to come? (informal) = Tu veux venir ? / Est-ce que tu veux venir ? / Veux-tu venir ?
+w *Vouloir* and an infinitive.
+b Good idea! = Bonne idée ! / C'est une bonne idée !
+w Feminine, so *bonne*.
+5 transform
+a Make it formal: *Tu es libre samedi ?* = Vous êtes libre samedi ? / Êtes-vous libre samedi ? / Vous êtes libres samedi ? / Est-ce que vous êtes libre samedi ?
+w *Tu es*, *vous êtes*.
+b Turn it into an invitation, starting with *ça te dit*: *manger ensemble* = Ça te dit de manger ensemble ?
+w *Ça te dit de* and an infinitive.
+5 fix
+a Ça te dit venir au cinéma ? = Ça te dit de venir au cinéma ? | *Ça te dit* needs *de* before a verb | *Te* should be *tu* | *Cinéma* is feminine
+w Before a noun, nothing: *ça te dit, un café ?*
+b Je suis désolée, je peux pas venir. = Je suis désolée, je ne peux pas venir. / Je suis désolé, je ne peux pas venir. | In writing, *ne* can't be left out | *Désolée* should be *désolées* | *Venir* should be *viens*
+w You'll say it without *ne* and write it with *ne*.
+5 hear
+a Avec plaisir ! À quelle heure ?
+w Accept, then ask the practical question.
+b Samedi, je suis déjà pris. ?? What does he mean? | he isn't free on Saturday | he's coming on Saturday | he bought something on Saturday
+w *Pris* is literally "taken".
+5 use
+a Invite a friend to something: what, and when. = Salut ! Ça te dit d'aller au match samedi soir ? :: (ca te dit|tu veux|on pourrait|tu es libre|viens|on va) && (<day>|ce soir|demain|week-end|fin de semaine|heure|midi)
+b Your friend says *Je n'ai pas le temps.* Convince them in two sentences. = Allez, ça dure seulement une heure ! Et tu vas adorer. :: \w+ \w+.*[.!?,] ?\w+ \w+

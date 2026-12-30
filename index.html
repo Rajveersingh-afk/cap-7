@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Cap 7</title>
+<meta name="description" content="A French tutor for the TEF Canada, from A1 to B2.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#000000">
+<meta name="apple-mobile-web-app-title" content="Cap 7">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="img/icon.svg">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="preload" href="fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css?v=1">
+</head>
+<body class="waiting">
+
+<!-- Every icon, drawn once -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-sound" viewBox="0 0 24 24"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5zM15.5 9.2a4 4 0 0 1 0 5.6M18 6.7a7.5 7.5 0 0 1 0 10.6"/></symbol>
+  <symbol id="i-mic" viewBox="0 0 24 24"><path d="M9 6a3 3 0 0 1 6 0v5a3 3 0 0 1-6 0zM5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m4.5 12.5 5 5 10-11"/></symbol>
+  <symbol id="i-half" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><path d="M12 5a7 7 0 0 1 0 14z" fill="currentColor"/></symbol>
+  <symbol id="i-miss" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  <symbol id="i-set" viewBox="0 0 24 24"><path d="M4 7h9M18 7h2M4 17h2M11 17h9"/><circle cx="15.5" cy="7" r="2.3"/><circle cx="8.5" cy="17" r="2.3"/></symbol>
+</svg>
+
+<header id="bar">
+  <a id="logo" href="#today" lang="fr" aria-label="Cap 7, first screen">Cap 7</a>
+  <nav id="tabs" aria-label="Pages"></nav>
+  <div id="sound"></div>
+</header>
+
+<main id="main"></main>
+
+<div id="toast" role="status" hidden></div>
+<dialog id="form" aria-labelledby="form-title"><form method="dialog">
+  <h2 id="form-title"></h2>
+  <div id="form-body"></div>
+  <p id="form-problem" class="slip" role="alert"></p>
+  <div class="row"><button class="main" id="form-save">Save</button><button type="button" class="side" id="form-close">Cancel</button><span id="form-extra"></span></div>
+</form></dialog>
+
+<script src="js/config.js?v=1" defer></script>
+<script src="js/ui.js?v=1" defer></script>
+<script src="js/speak.js?v=1" defer></script>
+<script src="js/text.js?v=1" defer></script>
+<script src="js/store.js?v=1" defer></script>
+<script src="js/progress.js?v=1" defer></script>
+<script src="js/lesson.js?v=1" defer></script>
+<script src="js/quiz.js?v=1" defer></script>
+<script src="js/home.js?v=1" defer></script>
+<script src="js/exam.js?v=1" defer></script>
+<script src="js/marks.js?v=1" defer></script>
+<script src="js/app.js?v=1" defer></script>
+</body>
+</html>

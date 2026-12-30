@@ -1,0 +1,299 @@
+# A1 7 | Family and home | La famille et la maison
+goal Describe people and places, say what belongs to whom, and read a housing ad with all its abbreviations.
+tef The listening test opens with short conversations you match to drawings, so words for people, rooms and positions come first. Housing ads and personal emails are everyday documents, like the ones reading questions 1 to 7 are about.
+
+== 1 My, your, his, her
+| | *frère* (masculine) | *sœur* (feminine) | *parents* (several) |
+| my | *mon frère* | *ma sœur* | *mes parents* |
+| your (tu) | *ton frère* | *ta sœur* | *tes parents* |
+| his, her | *son frère* | *sa sœur* | *ses parents* |
+| our | *notre frère* | *notre sœur* | *nos parents* |
+| your (vous) | *votre frère* | *votre sœur* | *vos parents* |
+| their | *leur frère* | *leur sœur* | *leurs parents* |
+The word matches the thing you own, not the owner. *Sa voiture* is "his car" and "her car".
+Before a vowel, a feminine noun takes *mon*, *ton* or *son*, because two vowels would bump: *mon amie*, *ton adresse*, *son école*.
+> Ma sœur et son mari habitent à Laval. = My sister and her husband live in Laval.
+> Quelle est votre adresse ? = What's your address?
+> Leurs enfants sont à l'école. = Their children are at school.
+! *Son* and *sa* don't tell you whether the owner is a man or a woman. In a recording, the name you heard a moment earlier does.
+! *Leur* and *leurs* sound the same, except before a vowel: *leurs amis* has a z.
+~ A boyfriend is *mon chum* and a girlfriend *ma blonde* in Québec. In France it's *mon copain* and *ma copine*.
+
+== 2 Beau, nouveau, vieux
+These three come before the noun and have a special form before a vowel. It sounds just like the feminine.
+| | Masculine | Before a vowel | Feminine |
+| beautiful | *un beau quartier* | *un bel immeuble* | *une belle vue* |
+| new | *un nouveau voisin* | *un nouvel emploi* | *une nouvelle adresse* |
+| old | *un vieux meuble* | *un vieil hôtel* | *une vieille maison* |
+To describe people, use *être* for the whole person and *avoir* for the parts. Parts of the body take *le*, *la* or *les*, not *mon* or *son*.
+> Il est grand, mince et brun. = He's tall, slim and dark-haired.
+> Elle a les yeux bleus et les cheveux courts. = She has blue eyes and short hair.
+> Nous cherchons un nouvel appartement. = We're looking for a new apartment.
+> Mon grand-père est vieux, mais il est en forme. = My grandfather is old, but he's in good shape.
+! *Nouveau* means new to you. *Neuf* means brand new. *Une nouvelle voiture* can be ten years old. *Une voiture neuve* comes from the factory.
+
+== 3 Il y a: there is, there are
+| Yes | No | Question |
+| *Il y a un balcon.* | *Il n'y a pas de balcon.* | *Y a-t-il un balcon ?* |
+| *Il y a des voisins.* | *Il n'y a pas de voisins.* | *Est-ce qu'il y a des voisins ?* |
+| *Il y a de la place.* | *Il n'y a plus de place.* | *Combien de places y a-t-il ?* |
+It never changes: one thing or a hundred, it's *il y a*. In fast speech it shrinks to "ya": *y a un problème*.
+> Dans la cuisine, il y a une table et quatre chaises. = In the kitchen there's a table and four chairs.
+> Il n'y a pas d'ascenseur dans l'immeuble. = There's no elevator in the building.
+> Il y a trop de bruit dans la rue. = There's too much noise in the street.
+- It's also how you describe a picture: *Il y a une femme devant une maison.*
+! *Il y a un problème* means "there's a problem". *C'est un problème* means "it's a problem". Before a time, *il y a* means "ago".
+
+== 4 Reading a housing ad
+Ads save space by cutting words. These are the ones to recognize.
+| In the ad | In full | Meaning |
+| `appt` | *appartement* | apartment |
+| `sdb` | *salle de bain* | bathroom |
+| `3 ½` | *trois et demie* | Québec: three rooms and a bathroom, so one bedroom |
+| `2 pièces`, `T2` | *deux pièces* | France: a living room and one bedroom |
+| `ch. comprises`, `cc` | *charges comprises* | utilities included |
+| `élec. non incl.` | *électricité non incluse* | electricity not included |
+| `RDC` | *rez-de-chaussée* | ground floor |
+| `réf. exigées` | *références exigées* | references required |
+| `proche métro` | *proche du métro* | close to the metro |
+> Appartement meublé, deux pièces, charges comprises. = Furnished one-bedroom apartment, utilities included.
+> Libre immédiatement, bail d'un an. = Available now, one-year lease.
+> Non-fumeurs seulement. Animaux interdits. = Non-smokers only. No pets.
+- *Une pièce* is any room. *Une chambre* has a bed in it.
+- Look for the small words: *sauf*, *non compris*, *en option*, *à partir de*, *exigé*. That's often where the answer to a question is.
+! In France, *le premier étage* is one floor above the street. The street level is *le rez-de-chaussée*. In North America the first floor is usually the street level.
+
+== 5 Where things are
+| French | English | Hear it |
+| *dans* | in, inside | *dans la cuisine* |
+| *sur*, *sous* | on, under | *sur la table*, *sous la chaise* |
+| *devant*, *derrière* | in front of, behind | *devant la porte*, *derrière la maison* |
+| *entre* | between | *entre la banque et le parc* |
+| *chez* | at someone's place | *chez mes parents* |
+| *à côté de* | next to | *à côté de la pharmacie* |
+| *en face de* | across from | *en face de l'école* |
+| *près de*, *loin de* | near, far from | *près du métro*, *loin du centre* |
+| *au-dessus de*, *au-dessous de* | above, below | *au-dessus du restaurant* |
+| *au bout de* | at the end of | *au bout du couloir* |
+When one of these ends in *de*, it joins with *le* and *les*: *à côté du parc*, *près des magasins*. *De la* and *de l'* stay as they are.
+> La salle de bain est au bout du couloir. = The bathroom is at the end of the hallway.
+> J'habite au-dessus d'une boulangerie. = I live above a bakery.
+> Le parc est en face de l'école, à côté du métro. = The park is across from the school, next to the metro.
+! *Devant* is for place, *avant* is for time: *devant la banque*, *avant midi*.
+! *Dessus* (above) and *dessous* (below) differ by one vowel, the `u` and `ou` from chapter 1.
+
+=== words
+# Family
+les parents (m pl) = parents
+la mère = mother
+le père = father
+le frère = brother
+le fils = son
+la fille = daughter, girl
+le grand-père = grandfather
+la grand-mère = grandmother
+l'oncle (m) = uncle
+la tante = aunt
+le cousin = cousin
+le bébé = baby
+le copain = boyfriend, friend
+la copine = girlfriend, friend
+# At home
+la pièce = room
+la table = table
+la chaise = chair
+le lit = bed
+le canapé = couch (*le divan* in Québec)
+le meuble = piece of furniture
+le frigo = fridge
+la fenêtre = window
+l'escalier (m) = stairs
+le rez-de-chaussée = ground floor
+le jardin = garden, yard
+la vue = view
+le bruit = noise
+les charges (f pl) = utilities, monthly fees
+déménager = to move (house) | Nous déménageons en mars. = We're moving in March.
+# Describing
+beau, belle = beautiful, handsome
+nouveau, nouvelle = new
+vieux, vieille = old
+jeune = young
+joli, jolie = pretty
+long, longue = long
+court, courte = short
+mince = slim
+brun, brune = brown, dark-haired
+sympa = nice, friendly
+bruyant, bruyante = noisy | La rue est bruyante le soir. = The street is noisy in the evening.
+clair, claire = bright, light
+sombre = dark
+les yeux (m pl) = eyes
+les cheveux (m pl) = hair
+# Where
+dans = in, inside
+sur = on
+sous = under
+devant = in front of
+derrière = behind
+entre = between
+à côté de = next to
+en face de = across from
+
+=== notice | Un courriel de Léa | Léa writes to a friend about her new place. Personal emails like this are part of the everyday documents in the reading test.
+F: Salut Inès ! = Hi Inès!
+F: Ça y est, j'ai mon nouvel appartement ! = That's it, I have my new apartment!
+F: Il est au rez-de-chaussée d'un vieil immeuble, en face de la station de métro. = It's on the ground floor of an old building, across from the metro station.
+F: Il y a deux pièces, une petite cuisine et un joli jardin derrière. = There are two rooms, a small kitchen and a pretty garden at the back.
+F: Il n'y a pas de bruit et mes voisins sont très gentils. = There's no noise and my neighbours are very nice.
+F: Le seul problème, c'est le chauffage : il n'est pas compris, et il est cher. = The only problem is the heating: it isn't included, and it's expensive.
+F: Mon frère et sa copine viennent samedi. Tu veux venir aussi ? = My brother and his girlfriend are coming on Saturday. Do you want to come too?
+F: Bises, Léa = Love, Léa
+? What doesn't Léa like about her apartment? | What the heating costs | The noise | The neighbours | The size of the garden
+w *Le seul problème* means "the only problem", so everything else is fine.
+? Where is it? | Across from the metro | Above a shop | Behind a park | Far from the metro
+w *En face de la station de métro*, on the ground floor.
+? Why is she writing? | To invite Inès over on Saturday | To ask for help with the move | To sell some furniture | To complain about her brother
+w The question at the end gives the purpose: *tu veux venir aussi ?*
+
+=== questions
+1 recognize
+a What does *sa voiture* mean? | his car or her car | only his car | only her car | their car
+w *Sa* agrees with *voiture*, not with the owner.
+b Fill the gap: *C'est … amie Julie.* | *mon* | *ma* | *mes* | *moi*
+w Before a vowel it's *mon*, even though Julie is a woman.
+1 recall
+a my parents = mes parents
+w Several, so *mes*.
+b their daughter = leur fille
+w One daughter: *leur*, with no s.
+1 transform
+a Make it plural: *notre voisin* = nos voisins
+w *Notre* becomes *nos*, for both genders.
+b Change "my" to "your" (formal): *mon adresse* = votre adresse
+w *Votre* never changes with the gender.
+1 fix
+a C'est ma adresse. = C'est mon adresse. | Before a vowel, *ma* becomes *mon* | *Adresse* is masculine | *C'est* should be *elle est*
+w *Adresse* is feminine. *Mon* is only there for the sound.
+b Julie vient avec sa frère. = Julie vient avec son frère. | *Frère* is masculine, so it's *son*, even though Julie is a woman | *Vient* should be *viens* | *Avec* should be *chez*
+w English looks at Julie. French looks at the brother.
+1 hear
+a Ma sœur habite chez nos parents.
+w *Nos* and *mes* are easy to mix up. Listen to the first letter.
+b Leurs amis sont ici. ?? One friend, or several? | several | one | you can't tell
+w The z before *amis* and the verb *sont* both say plural.
+1 use
+a Say who's in your family. = J'ai deux frères et ma mère habite à Toronto. :: \b(mon|ma|mes|un|une|des|deux|trois|quatre) (grand-|petit |petite |grand |grande )?(pere|mere|frere|soeur|parents|fils|fille|oncle|tante|cousin|mari|femme|enfant)
+b Write about a friend and something that belongs to them. = Mon ami Marc aime sa nouvelle voiture. :: \b(son|sa|ses) \w+
+2 recognize
+a Fill the gap: *un … immeuble* | *vieil* | *vieux* | *vieille* | *vieils*
+w Masculine, before a vowel. It sounds like *vieille*.
+b *C'est une voiture neuve.* What do you know about it? | It has never been used | It's new to the owner, but maybe used | It's the owner's ninth car | It's very old
+w *Neuf* and *neuve* mean brand new.
+2 recall
+a a beautiful apartment = un bel appartement
+w *Bel* before a vowel.
+b a new address = une nouvelle adresse
+w Feminine, so *nouvelle*, vowel or not.
+2 transform
+a Replace *quartier* with *immeuble*: *un beau quartier* = un bel immeuble
+w The vowel turns *beau* into *bel*.
+b Replace *maison* with *quartier*: *une vieille maison* = un vieux quartier
+w From feminine to masculine, before a consonant.
+2 fix
+a J'ai un nouveau emploi. = J'ai un nouvel emploi. | Before a vowel, *nouveau* becomes *nouvel* | *Nouveau* should come after *emploi* | *Emploi* is feminine
+w Same as *un bel immeuble* and *un vieil hôtel*.
+b Elle a ses yeux verts. = Elle a les yeux verts. | Parts of the body take *le*, *la* or *les* | *Verts* should be *vertes* | *A* should be *est*
+w The verb *avoir* already says whose eyes they are.
+2 hear
+a C'est un vieil immeuble, mais il est beau.
+w *Vieil* sounds like "vyay".
+b C'est ma nouvelle voisine. ?? A man, or a woman? | a woman | a man | you can't tell
+w *Ma*, *nouvelle* and the n of *voisine* all agree.
+2 use
+a Describe someone in your family: height, hair or eyes. = Mon frère est grand. Il a les cheveux courts et les yeux bruns. :: (est|a) \w+ && (cheveux|yeux|ans|grand|petit|mince|jeune|vieux|vieille|brun|blond)
+b Describe a building or a street you know, with *beau*, *vieux* or *nouveau*. = C'est un vieil immeuble avec une belle vue. :: \b(beau|bel|belle|beaux|belles|vieux|vieil|vieille|nouveau|nouvel|nouvelle)\b
+3 recognize
+a Which one means "There are no neighbours"? | *Il n'y a pas de voisins.* | *Il n'y a pas des voisins.* | *Il n'y a pas les voisins.* | *Ils n'ont pas de voisins.*
+w *De* after *pas*. The last one is "they have no neighbours".
+b A sign says *Il n'y a plus de place.* What do you do? | Look somewhere else, because it's full | Go in, because there's more room | Pay extra for a seat | Wait in line for a bigger table
+w *Ne … plus* means "no more".
+3 recall
+a There's a balcony. = Il y a un balcon.
+w Three short words that never change.
+b Is there an elevator? (swap verb and pronoun) = Y a-t-il un ascenseur ?
+w The t only helps the sound.
+3 transform
+a Make it negative: *Il y a un jardin.* = Il n'y a pas de jardin.
+w *N'* before *y*, and *un* becomes *de*.
+b Turn it into a question with *est-ce que*: *Il y a des meubles.* = Est-ce qu'il y a des meubles ?
+w *Que* shortens before *il*.
+3 fix
+a Il y ont deux chambres. = Il y a deux chambres. | *Il y a* never changes, even for several things | *Il* should be *ils* | *Deux* needs *de* after it
+w The verb stays with *il*, whatever comes after.
+b Il n'y a pas des chaises. = Il n'y a pas de chaises. | After *pas*, *des* becomes *de* | *Chaises* should be singular | *N'* should be *ne*
+w The rule from chapter 5 again. It comes up all the time.
+3 hear
+a Il y a une table et quatre chaises.
+w Said fast, *il y a* is almost "ya".
+b Il n'y a pas de bruit la nuit. ?? What's it like at night? | quiet | noisy | dark
+w *Bruit* (noise) and *nuit* (night) rhyme, so keep them apart.
+3 use
+a Say what there is and what there isn't in your kitchen. = Dans ma cuisine, il y a une table, mais il n'y a pas de fenêtre. :: il y a && il n'y a pas (de |d')
+b Say what you can see from your window, with *il y a*. = Devant ma fenêtre, il y a un parc et des maisons. :: il y a (un|une|des|la|le|de|beaucoup|trop|deux|trois)
+4 recognize
+a In an ad, what does *charges comprises* tell you? | Utilities are in the price | There's an extra fee | You can pay by card | The place is furnished
+w *Les charges* are heating, water and building costs, not a price you're charged.
+b An ad in France offers *un deux-pièces*. What do you get? | a living room and one bedroom | two bedrooms and a living room | two floors | two bathrooms
+w *Une pièce* is any room, and the kitchen and bathroom aren't counted.
+4 recall
+a the ground floor = le rez-de-chaussée
+w Said "ray-duh-show-say". Written `RDC` in ads.
+b utilities included = charges comprises
+w Feminine plural, so *comprises*.
+4 transform
+a Write it in full: `sdb` = salle de bain / salle de bains / la salle de bain
+w Both *bain* and *bains* are fine.
+b Write it in full: `élec. non incl.` = électricité non incluse
+w `Incl.` can hide *inclus* or *incluse*. *Électricité* is feminine.
+4 fix
+a Les charges sont compris. = Les charges sont comprises. | *Charges* is feminine plural, so it's *comprises* | *Sont* should be *ont* | *Les* should be *des*
+w You hear a z at the end of *comprises*.
+b Les animaux sont interdit. = Les animaux sont interdits. | The adjective takes the plural of *animaux* | *Animaux* should be *animals* | *Interdit* should come first
+w Silent s, but the writing test sees it.
+4 hear
+a L'électricité n'est pas comprise.
+w *Comprise* with a z sound: feminine, like *électricité*.
+b Le bail est d'un an et les animaux sont interdits. ?? Who can't rent this place? | someone with a cat | someone who smokes | someone who needs a year
+w *Interdit* is "not allowed".
+4 use
+a Write a one-line ad for the place where you live. = Appartement à louer, une chambre, près du métro, chauffage compris. :: (louer|appartement|maison|chambre|piece|studio) && \w+ \w+ \w+
+b Ask a landlord what the rent includes. = Est-ce que l'électricité est comprise dans le loyer ? :: (compris|inclu)
+5 recognize
+a *La banque est en face du parc.* Where's the bank? | across from the park | in the park | behind the park | next to the park
+w *En face de*: the two are facing each other.
+b Fill the gap: *à côté … métro* | *du* | *de* | *de la* | *des*
+w *Métro* is masculine: *de* and *le* become *du*.
+5 recall
+a under the table = sous la table
+w *Sous* has the "oo" sound, *sur* has the "ee with round lips" sound.
+b next to the pharmacy = à côté de la pharmacie
+w *De la* doesn't shrink.
+5 transform
+a Say the opposite: *devant l'immeuble* = derrière l'immeuble
+w In front, behind.
+b Replace *la banque* with *le métro*: *près de la banque* = près du métro
+w *De la* becomes *du*.
+5 fix
+a Le parc est à côté de le métro. = Le parc est à côté du métro. | *De* and *le* join into *du* | *À côté* should be *en côté* | *Métro* is feminine
+w You never see x{de le} before a noun.
+b Je suis avant la porte. (standing there) = Je suis devant la porte. | *Avant* is for time. For a place it's *devant* | *Suis* should be *ai* | *La* should be *à la*
+w *Avant la porte* could only mean "before you reach the door" in directions.
+5 hear
+a Les clés sont sur la table, à côté du téléphone.
+w Two positions in one sentence: on, and next to.
+b J'habite au-dessus d'un restaurant. ?? Where does she live? | above a restaurant | below a restaurant | next to a restaurant
+w *Dessus* is above, *dessous* is below. One vowel apart.
+5 use
+a Say where you live, using two places nearby. = J'habite entre le parc et la station. :: (entre|a cote d|en face d|pres d|derriere|devant|au-dessus d|loin d)
+b Say where three things are in your room. = Le lit est sous la fenêtre. L'ordinateur est sur la table. La lampe est à côté du lit. :: (est|sont) .*(est|sont)

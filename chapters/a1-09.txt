@@ -1,0 +1,298 @@
+# A1 9 | Getting around | Se déplacer
+goal Buy a ticket, follow directions, understand a station announcement, and say where you're from and where you're going.
+tef Public announcements are one of the first recording types in the listening test. They nearly all follow the same plan: which train, what changed, why, and what to do now.
+
+== 1 Going to, coming from
+*Aller* (go) is irregular. *Venir* (come) is in chapter 4.
+|| *je vais* | *tu vas* | *il va* | *nous allons* | *vous allez* | *ils vont* |
+*À* and *de* join with *le* and *les*, but never with *la* or *l'*.
+| Place | Going there | Coming from there |
+| *le marché* | *au marché* | *du marché* |
+| *la gare* | *à la gare* | *de la gare* |
+| *l'hôpital* | *à l'hôpital* | *de l'hôpital* |
+| *les magasins* | *aux magasins* | *des magasins* |
+For a person, or a person's office, use *chez*: *chez Paul*, *chez le médecin*, *chez moi*.
+> Je vais au travail en métro. = I go to work by metro.
+> Elle va chez le dentiste demain. = She's going to the dentist tomorrow.
+> Nous venons de la gare. = We're coming from the station.
+> On y va ! = Let's go!
+- *Y* means "there": *j'y vais* is "I'm going". You'll hear *on y va* ten times a day.
+! x{À le} and x{de le} never appear before a noun. It's always *au* and *du*.
+
+== 2 Cities, countries, provinces
+| Kind of place | In or to | From |
+| a city | *à Montréal* | *de Montréal* |
+| a feminine country, most end in e | *en France* | *de France* |
+| a masculine country | *au Canada* | *du Canada* |
+| a plural country | *aux États-Unis* | *des États-Unis* |
+| a feminine province, or one with a vowel | *en Colombie-Britannique*, *en Ontario* | *de Colombie-Britannique*, *d'Ontario* |
+| a masculine province | *au Québec*, *au Manitoba* | *du Québec*, *du Manitoba* |
+*Le Mexique* and *le Cambodge* end in e and are masculine anyway: *au Mexique*.
+> J'habite à Vancouver, en Colombie-Britannique. = I live in Vancouver, in British Columbia.
+> Elle vient du Mexique, mais elle travaille au Canada. = She's from Mexico, but she works in Canada.
+> Mes cousins habitent aux États-Unis. = My cousins live in the United States.
+- With *visiter* there's no "to", so the article stays: *je voudrais visiter la France*.
+! *À Québec* is in the city. *Au Québec* is anywhere in the province. In a recording, that one vowel can be the whole answer.
+
+== 3 By bus, by train, on foot
+| You use | When | Hear it |
+| *en* | you sit inside it | *en bus*, *en voiture*, *en train*, *en avion* |
+| *à* | you're on it, or on your feet | *à vélo*, *à pied* |
+| *prendre* and an article | the ride you take | *prendre le bus*, *prendre l'avion* |
+| *monter dans*, *descendre de* | getting on, getting off | *monter dans le train*, *descendre du bus* |
+> Je voudrais un aller-retour pour Ottawa, s'il vous plaît. = I'd like a return ticket to Ottawa, please.
+> Il faut vingt minutes à pied. = It takes twenty minutes on foot.
+> Vous descendez à la prochaine station. = You get off at the next station.
+> Le bus passe toutes les dix minutes. = The bus comes every ten minutes.
+- One way is *un aller simple*. There and back is *un aller-retour*.
+! *Descendre* means both "go down" and "get off", so *descendre du bus* isn't about stairs.
+~ In Québec many people say *l'autobus* for the bus, and *un char* or *une auto* for a car.
+
+== 4 Telling someone what to do
+For instructions, take the present and drop *tu* or *vous*. Verbs in `-er` also lose the s of *tu*.
+| Verb | To a friend | To a stranger or a group |
+| *tourner* | *Tourne à gauche !* | *Tournez à gauche.* |
+| *continuer* | *Continue tout droit !* | *Continuez tout droit.* |
+| *prendre* | *Prends le bus !* | *Prenez le bus.* |
+| *aller* | *Va au feu !* | *Allez au feu.* |
+| *être* | *Sois à l'heure !* | *Soyez à l'heure.* |
+In the negative, *ne* and *pas* go around the verb as usual: *ne tournez pas*, *n'oublie pas*.
+> Allez tout droit, puis prenez la deuxième rue à gauche. = Go straight ahead, then take the second street on the left.
+> Tournez à droite au feu. = Turn right at the traffic light.
+> Traversez le pont et continuez jusqu'à la banque. = Cross the bridge and keep going until the bank.
+> N'oubliez pas votre billet. = Don't forget your ticket.
+- "Let's" uses the *nous* form: *allons au parc*, *prenons un taxi*.
+! *Tout droit* is straight ahead. *À droite* is to the right. The only difference you hear is the t at the end of *droite*.
+
+== 5 Understanding an announcement
+| You hear | It means |
+| *à destination de* | going to |
+| *en provenance de* | arriving from |
+| *part de la voie 3~trois* | leaves from track 3 |
+| *a dix minutes de retard* | is ten minutes late |
+| *est supprimé*, *est annulé* | is cancelled |
+| *en raison de*, *à cause de* | because of |
+| *veuillez présenter* | please show |
+| *il faut changer* | you have to change |
+*Il faut* and an infinitive is "you have to", "we have to" or "one has to". The subject is always *il*, and it never changes. With an amount of time it means "it takes": *il faut une heure*.
+> Le train à destination de Québec part de la voie 5. ~~ Le train à destination de Québec part de la voie cinq. = The train to Québec City leaves from track 5.
+> Le bus 99 est en retard en raison de travaux. ~~ Le bus quatre-vingt-dix-neuf est en retard en raison de travaux. = Bus 99 is late because of construction.
+> Veuillez présenter votre billet et une pièce d'identité. = Please show your ticket and ID.
+> Pour Laval, il faut changer à la prochaine station. = For Laval, you have to change at the next station.
+- *Veuillez* is an official "please". It's followed by an infinitive.
+! *Il ne faut pas* means you must not. It doesn't mean "you don't have to": *il ne faut pas fumer ici*.
+
+=== words
+# Getting there
+aller = to go
+l'avion (m) = plane
+le train = train
+le métro = subway, metro
+le bus = bus
+le vélo = bike
+à pied = on foot
+la route = road
+le trajet = trip, commute | Le trajet dure une heure. = The trip takes an hour.
+le voyage = trip, journey
+conduire = to drive
+le permis de conduire = driver's licence
+l'essence (f) = gas, petrol
+# Stations and airports
+le quai = platform
+la voie = track
+l'arrivée (f) = arrival
+le départ = departure
+le retard = delay
+la correspondance = connection, transfer
+l'aller-retour (m) = return ticket
+l'aller simple (m) = one-way ticket
+le guichet = ticket counter
+le voyageur = traveller
+la valise = suitcase
+le passeport = passport
+la douane = customs
+l'aéroport (m) = airport
+le vol = flight
+monter = to go up, to get on
+descendre = to go down, to get off
+changer = to change
+# Directions
+à gauche = on the left
+à droite = on the right
+tout droit = straight ahead
+tourner = to turn
+traverser = to cross
+continuer = to continue
+le feu = traffic light
+le coin = corner
+le pont = bridge
+le centre-ville = downtown
+loin = far
+premier, première = first
+deuxième = second
+# In announcements
+il faut = you have to, it takes
+la neige = snow
+attention = careful, attention
+oublier = to forget
+garder = to keep | Gardez votre billet. = Keep your ticket.
+
+=== dialogue | À la gare | You hear an announcement, then a traveller asks for help. Listen once with the text hidden, then again with it.
+J Annonce: Mesdames et messieurs, votre attention, s'il vous plaît. = Ladies and gentlemen, your attention, please.
+J Annonce: Le train de 14 h 20 à destination d'Ottawa a trente minutes de retard en raison de la neige. ~~ Le train de quatorze heures vingt à destination d'Ottawa a trente minutes de retard en raison de la neige. = The 2:20 p.m. train to Ottawa is thirty minutes late because of the snow.
+J Annonce: Il part de la voie 7, et non de la voie 4. ~~ Il part de la voie sept, et non de la voie quatre. = It leaves from track 7, not track 4.
+M Voyageur: Excusez-moi, madame. Où est la voie 7 ? ~~ Excusez-moi, madame. Où est la voie sept ? = Excuse me, ma'am. Where is track 7?
+F Employée: Prenez cet escalier, tournez à gauche et allez tout droit. C'est au bout. = Take these stairs, turn left and go straight ahead. It's at the end.
+M Voyageur: Et pour Kingston, est-ce qu'il faut changer ? = And for Kingston, do I have to change?
+F Employée: Non, c'est direct. Vous descendez au troisième arrêt. = No, it's direct. You get off at the third stop.
+M Voyageur: Est-ce que j'ai le temps d'acheter un café ? = Do I have time to buy a coffee?
+F Employée: Oui, il y a un café en face du quai. Mais gardez votre billet avec vous. = Yes, there's a café across from the platform. But keep your ticket with you.
+M Voyageur: Merci, c'est gentil. = Thank you, that's kind.
+? When will the train leave? | 2:50 p.m. | 2:20 p.m. | 2:30 p.m. | 4:50 p.m.
+w 14:20 plus thirty minutes. Expect to do one small sum in announcements.
+? What has changed, besides the time? | The track | The destination | The price | The number of stops
+w *Voie 7, et non voie 4*: "and not" gives you the old information.
+? How does he get to Kingston? | He gets off at the third stop | He changes trains in Ottawa | He takes a bus | He buys another ticket
+w *C'est direct* means no change.
+
+=== questions
+1 recognize
+a Fill the gap: *Je vais … marché.* | *au* | *à le* | *à la* | *aux*
+w *À* and *le* join into *au*.
+b Fill the gap: *Elle va … le médecin.* | *chez* | *à* | *dans* | *en*
+w A person's office takes *chez*.
+1 recall
+a We're going to the train station. (with *nous*) = Nous allons à la gare.
+w Feminine, so *à la* stays apart.
+b They're going to the hospital. (with *ils*) = Ils vont à l'hôpital.
+w Only four verbs end in *-ont* with *ils*: *sont*, *ont*, *font*, *vont*.
+1 transform
+a Change "going to" to "coming from": *Je vais au bureau.* = Je viens du bureau.
+w *Au* becomes *du*.
+b Say it about *vous*: *Tu vas à la banque ?* = Vous allez à la banque ?
+w *Tu vas*, *vous allez*.
+1 fix
+a Il va au dentiste. = Il va chez le dentiste. | To a person's office, it's *chez* | *Dentiste* is feminine | *Va* should be *vas*
+w You go *à la clinique*, but *chez le dentiste*.
+b Je viens de le travail. = Je viens du travail. | *De* and *le* join into *du* | *Viens* should be *vient* | *Travail* should be *travailler*
+w Same as *près du métro*.
+1 hear
+a Nous allons au marché samedi.
+w *Au* is a single "oh" sound.
+b Elle vient de l'aéroport. ?? Is she on her way to the airport? | no, she's coming from it | yes, she's on her way there | no, she works there
+w *Venir de* is the opposite of *aller à*.
+1 use
+a Name two places you go every week. = Je vais au travail et je vais au gym. :: (vais|va|allons) .*(au |a la |a l'|aux |chez |en |a )
+b Say where you're going after work or after school. = Après le travail, je vais chez ma sœur. :: \b(vais|va|allons)\b && (au |a la |a l'|aux |chez |en |a )
+2 recognize
+a *Il habite à Québec.* Where does he live? | in Québec City | somewhere in the province of Québec | in Montréal | just outside Québec City
+w *À* goes with cities. The province would be *au Québec*.
+b Fill the gap: *Elle travaille … États-Unis.* | *aux* | *au* | *en* | *à*
+w Plural country: *aux*.
+2 recall
+a in Canada = au Canada
+w Masculine country.
+b in British Columbia = en Colombie-Britannique
+w Feminine, so *en* and no article.
+2 transform
+a Replace *Paris* with *France*: *J'habite à Paris.* = J'habite en France.
+w From a city to a feminine country.
+b Change "is in" to "comes from": *Elle est au Mexique.* = Elle vient du Mexique.
+w *Au* becomes *du*.
+2 fix
+a Je vais à Canada. = Je vais au Canada. | *Canada* is masculine, so "to" is *au* | *Vais* should be *va* | *Canada* is a city
+w *À* alone is for cities.
+b Ils habitent en Montréal. = Ils habitent à Montréal. | A city always takes *à* | *Montréal* needs an article | *Habitent* should be *habite*
+w *En* is for feminine countries and provinces.
+2 hear
+a Elle vient de Belgique et elle habite au Québec.
+w *De* with no article for a feminine country, *au* for a masculine province.
+b Je travaille au Québec. ?? The city, or the province? | the province | the city | you can't tell
+w *Au* gives it away. The city would be *à Québec*.
+2 use
+a Say where you come from and where you live now. = Je viens du Mexique et j'habite à Vancouver. :: viens (de |d'|du |des ) && habite
+b Name two countries you'd like to visit. = Je voudrais visiter la France et le Japon. :: (voudrais|aimerais|veux) .*\b(et|,)
+3 recognize
+a How do you say "on foot"? | *à pied* | *en pied* | *au pied* | *par pied*
+w *À* when you're not sitting inside something.
+b You're going to Ottawa and coming back. What do you ask for? | *un aller-retour* | *un aller simple* | *une correspondance* | *un départ*
+w *Aller* and *retour*: there and back.
+3 recall
+a I go to work by bus. (with *aller*) = Je vais au travail en bus. / Je vais au travail en autobus. / Je vais travailler en bus.
+w *En* because you're inside the bus.
+b You get off at the next station. (formal) = Vous descendez à la prochaine station.
+w *Prochain* goes before the noun here.
+3 transform
+a Say the same thing with *prendre*: *Je voyage en train.* = Je prends le train.
+w *En* disappears and the article comes in.
+b Say the opposite: *monter dans le bus* = descendre du bus
+w *De* and *le* join into *du*.
+3 fix
+a Je vais au travail par pied. = Je vais au travail à pied. | "On foot" is *à pied* | *Pied* should be *pieds* | *Au travail* should come last
+w *À pied*, *à vélo*.
+b Elle voyage dans avion. = Elle voyage en avion. | For the way you travel, use *en* | *Avion* is feminine | *Voyage* should be *voyager*
+w *Dans l'avion* is possible, but it means inside the plane.
+3 hear
+a Le bus passe toutes les quinze minutes. ?? How often does the bus come? | every 15 minutes | every 5 minutes | every 50 minutes
+w *Cinq*, *quinze*, *cinquante*: the old trap.
+b Je voudrais un aller simple pour Toronto.
+w One way. *Aller-retour* would be both ways.
+3 use
+a Explain how you get to work or school, and how long it takes. = Je prends le bus et il faut trente minutes. :: (prends|vais|bus|metro|voiture|velo|pied|train) && (minute|heure)
+b Buy a train ticket: where to, when, and one way or return. = Bonjour, je voudrais un aller-retour pour Montréal, demain matin, s'il vous plaît. :: (aller-retour|aller retour|aller simple|billet) && pour \w+
+4 recognize
+a What does *Allez tout droit* tell you? | go straight ahead | turn right | turn around | stop at the corner
+w *Tout droit* has no t sound at the end. *Droite* does.
+b You're giving directions to a friend. Which one is right? | *Tourne à gauche !* | *Tournes à gauche !* | *Tournez à gauche !* | *Tourner à gauche !*
+w For *tu*, a verb in `-er` loses its s.
+4 recall
+a Turn left. (formal) = Tournez à gauche.
+w The *vous* form without *vous*.
+b Don't forget your ticket. (formal) = N'oubliez pas votre billet.
+w *N'* before the vowel, *pas* after the verb.
+4 transform
+a Turn it into an instruction: *Vous prenez la première rue à droite.* = Prenez la première rue à droite.
+w Just drop *vous*.
+b Make it negative: *Traversez ici.* = Ne traversez pas ici.
+w *Ne* goes first, since there's no subject.
+4 fix
+a Vas tout droit ! = Va tout droit ! | In an instruction to a friend, *aller* loses its s | *Droit* should be *droite* | *Vas* should be *aller*
+w *Tu vas*, but *va !*
+b Prendez le bus ici. = Prenez le bus ici. | *Prendre* has no d with *vous* | *Le bus* should be *au bus* | *Prendez* should be *prends*
+w *Vous prenez*, so *prenez !*
+4 hear
+a Tournez à droite au feu.
+w You hear the t of *droite*: right, not straight.
+b Continuez tout droit jusqu'au pont. ?? What do you do? | go straight until the bridge | turn right at the bridge | cross the bridge and turn
+w *Jusqu'au pont*: the bridge is where this instruction stops.
+4 use
+a Explain how to get from the nearest stop to your home, in two steps. = Prenez la première rue à gauche, puis continuez tout droit. :: (prenez|tournez|allez|continuez|traversez|descendez|prends|tourne|va|continue|traverse) && (a gauche|a droite|tout droit|jusqu|rue)
+b Give a friend two pieces of advice for the exam. = Arrive tôt et n'oublie pas ton passeport ! :: \w+ .*\b(et|,|!|\.|puis) \w+
+5 recognize
+a *Il ne faut pas fumer ici.* What does it mean? | Smoking isn't allowed here | You don't have to smoke here | Nobody smokes here any more | You can smoke here
+w *Il ne faut pas* forbids.
+b *Le train est supprimé.* What happened? | It's cancelled | It's late | It's full | It's on another track
+w *Supprimé* and *annulé* both mean it isn't coming.
+5 recall
+a You have to change in Toronto. (with *il faut*) = Il faut changer à Toronto.
+w *Il faut* and an infinitive.
+b because of the snow = à cause de la neige / en raison de la neige
+w Announcements prefer *en raison de*. In conversation it's *à cause de*.
+5 transform
+a Say it with *il faut*: *Vous devez présenter un billet.* = Il faut présenter un billet.
+w *Il faut* leaves out who has to do it.
+b Say it isn't allowed: *Il faut traverser ici.* = Il ne faut pas traverser ici.
+w *Ne* and *pas* go around *faut*.
+5 fix
+a Ils faut attendre sur le quai. = Il faut attendre sur le quai. | The subject is always *il* | *Attendre* should be *attendent* | *Sur* should be *sous*
+w *Il* here isn't a person, so it never becomes *ils*.
+b Il faut prends le bus. = Il faut prendre le bus. | After *il faut*, the verb stays in the infinitive | *Prends* should be *prend* | *Le* should be *un*
+w Same as after *je peux* and *je dois*.
+5 hear
+a Le train à destination d'Ottawa part de la voie douze. ?? Which track? | 12 | 2 | 10
+w *Deux*, *dix* and *douze* all start with d. The z sound at the end makes it 12.
+b Veuillez présenter votre billet et votre passeport.
+w *Veuillez* sounds like "vuh-yay". It's the official "please".
+5 use
+a Say two things you have to do before the exam, with *il faut*. = Il faut réserver une date et il faut apporter un passeport. :: il faut \w+.*\b(et|,|\.|puis) \w+
+b Write an announcement: a bus is late, and why. = Le bus 10 a vingt minutes de retard en raison de la neige. :: (retard|annule|supprime) && (raison|cause|parce)

@@ -1,0 +1,3 @@
+__pycache__/
+audio/check*.json
+.DS_Store

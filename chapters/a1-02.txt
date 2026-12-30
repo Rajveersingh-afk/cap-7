@@ -1,0 +1,308 @@
+# A1 2 | Être, avoir and introductions | Se présenter
+goal Introduce yourself and other people, say your age, job and nationality, and know when to say tu and when to say vous.
+tef Speaking section A is a formal phone call, all in vous. Section B is a chat with a friend, all in tu. Mixing them up costs marks, so get used to choosing from the start.
+
+== 1 Être: who and where you are
+*Être* means "to be". It's irregular, it's the most common verb in French, and part of the past tense is built on it later on.
+| Who | être | Meaning |
+| *je* | *je suis* | I am |
+| *tu* | *tu es* | you are (one person you know) |
+| *il, elle, on* | *il est*, *elle est*, *on est* | he is, she is, we are |
+| *nous* | *nous sommes* | we are |
+| *vous* | *vous êtes* | you are (formal, or several people) |
+| *ils, elles* | *ils sont*, *elles sont* | they are |
+> Je suis en retard. = I'm late.
+> Nous sommes au bureau. = We're at the office.
+> Vous êtes prête ? = Are you ready? (to a woman, formal)
+> On est fatigués. = We're tired.
+- *On* is how people say "we" in everyday speech. The verb stays in the *il* form, but the adjective can be plural: *on est prêts*.
+- *Ils* covers men and mixed groups. *Elles* is only for a group with no men in it.
+! *Tu es*, *il est* and *et* (and) sound almost the same. Listen for the word in front.
+~ In fast speech *je suis* shrinks to something like "shwee", and in Québec to "shoo". *Tu es* becomes *t'es* everywhere.
+
+== 2 Avoir: what you have, and how you feel
+*Avoir* means "to have". French also uses it for age and for a lot of feelings where English says "to be".
+| Who | avoir | Meaning |
+| *je* | *j'ai* | I have |
+| *tu* | *tu as* | you have |
+| *il, elle, on* | *il a*, *elle a*, *on a* | he has, she has, we have |
+| *nous* | *nous avons* | we have |
+| *vous* | *vous avez* | you have |
+| *ils, elles* | *ils ont*, *elles ont* | they have |
+| French says | Word for word | English says |
+| *J'ai trente ans.* | I have thirty years | I'm thirty |
+| *J'ai faim et j'ai soif.* | I have hunger, I have thirst | I'm hungry and thirsty |
+| *J'ai froid.* | I have cold | I'm cold |
+| *Tu as raison.* | you have reason | You're right |
+| *Il a peur.* | he has fear | He's afraid |
+| *J'ai sommeil.* | I have sleep | I'm sleepy |
+| *J'ai besoin d'aide.* | I have need of help | I need help |
+> Tu as quel âge ? = How old are you?
+> Elle a quarante-deux ans. = She's forty-two.
+> Nous avons besoin d'un logement. = We need a place to live.
+! Never say x{je suis trente ans}. Age is something you have, and you can't leave out *ans*.
+! *Ils ont* has a z in the middle (they have). *Ils sont* has an s (they are). One consonant turns "have" into "are".
+
+== 3 Jobs and nationalities
+Words for people change with the person. Add e for a woman and s for several people. Some endings change more than that.
+| A man | A woman | Pattern |
+| *français* | *française* | add e, and you hear the consonant |
+| *canadien* | *canadienne* | `-ien` to `-ienne` |
+| *infirmier* | *infirmière* | `-er` to `-ère` |
+| *vendeur* | *vendeuse* | `-eur` to `-euse` |
+| *directeur* | *directrice* | `-teur` to `-trice` |
+| *belge* | *belge* | ends in e already, so no change |
+After *être*, a job stands alone, with no article: *je suis infirmier*. The article comes back after *c'est*, or when you add a description: *c'est un bon infirmier*.
+> Elle est informaticienne. = She works in IT.
+> Je suis mexicain et ma femme est canadienne. = I'm Mexican and my wife is Canadian.
+> Ils sont étudiants. = They're students.
+- A nationality has a small letter as an adjective: *il est canadien*. It takes a capital only as a name for a person: *un Canadien*.
+- Languages always have a small letter: *le français*, *l'anglais*.
+! "I'm a student" has an "a" in English and nothing in French: *je suis étudiant*.
+
+== 4 C'est or il est?
+Both can mean "he is", "she is" or "it is". What comes next decides.
+| What comes next | Use | Hear it |
+| *un, une, le, la, mon* and a noun | *c'est* | *C'est un ami.* |
+| a name | *c'est* | *C'est Marie.* |
+| several people or things | *ce sont* | *Ce sont mes collègues.* |
+| an adjective about a person | *il est, elle est* | *Elle est gentille.* |
+| a job with no article | *il est, elle est* | *Il est médecin.* |
+| an adjective about a situation | *c'est* | *C'est facile.* |
+> C'est mon collègue. Il est ingénieur. = That's my colleague. He's an engineer.
+> Qui est-ce ? C'est la voisine. = Who is it? It's the neighbour.
+> C'est gentil, merci. = That's kind of you, thanks.
+- In speech you'll hear *c'est* with a plural too: *c'est mes collègues*. Write *ce sont*.
+! "He's a friend" is *c'est un ami*. x{Il est un ami} is the mistake English pushes you into.
+
+== 5 Tu or vous
+French makes you decide how formal you are before you finish your first sentence. *Vous* is also the plural, for any group.
+| | *tu* | *vous* |
+| Who | family, friends, children, most colleagues | strangers, clients, officials, anyone you call *monsieur* or *madame* |
+| What's your name? | *Comment tu t'appelles ?* | *Comment vous appelez-vous ?* |
+| How are you? | *Comment vas-tu ?* | *Comment allez-vous ?* |
+| Please | *s'il te plaît* | *s'il vous plaît* |
+| And you? | *Et toi ?* | *Et vous ?* |
+*S'appeler* is the verb behind your name. It carries a small extra word that changes with the person.
+|| *je m'appelle* | *tu t'appelles* | *il s'appelle* | *nous nous appelons* | *vous vous appelez* | *ils s'appellent* |
+> Je m'appelle Sofia. Enchantée ! = My name is Sofia. Pleased to meet you! (a woman speaking)
+> Je vous présente Julie, ma collègue. = Let me introduce Julie, my colleague.
+> On peut se tutoyer ? = Can we say "tu" to each other?
+! Pick one and hold it. x{Bonjour madame, tu as…} mixes two worlds, and the examiner is listening for exactly that.
+~ In Québec people switch to *tu* sooner, even in shops. In the exam's phone call, stay with *vous*.
+
+=== words
+# Nationalities
+canadien, canadienne = Canadian
+français, française = French
+québécois, québécoise = from Québec
+belge = Belgian
+suisse = Swiss
+américain, américaine = American
+mexicain, mexicaine = Mexican
+indien, indienne = Indian
+chinois, chinoise = Chinese
+philippin, philippine = Filipino
+étranger, étrangère = foreign, from abroad
+# Jobs
+étudiant, étudiante = student
+employé, employée = employee
+technicien, technicienne = technician
+informaticien, informaticienne = IT specialist
+ingénieur, ingénieure = engineer
+infirmier, infirmière = nurse
+médecin = doctor | Ma mère est médecin. = My mother is a doctor.
+enseignant, enseignante = teacher
+serveur, serveuse = server, waiter
+vendeur, vendeuse = salesperson
+directeur, directrice = director, manager
+retraité, retraitée = retired
+# People
+l'homme (m) = man
+la femme = woman, wife
+le mari = husband
+l'ami (m) = friend (a man)
+l'amie (f) = friend (a woman)
+le collègue = colleague (*la collègue* for a woman)
+le voisin = neighbour (a man)
+la voisine = neighbour (a woman)
+les gens (m pl) = people | Les gens sont gentils ici. = People are nice here.
+# How you are
+fatigué, fatiguée = tired
+malade = sick
+content, contente = happy, glad
+prêt, prête = ready
+en retard = late
+en avance = early
+gentil, gentille = kind, nice
+marié, mariée = married
+célibataire = single
+# With avoir
+avoir faim = to be hungry
+avoir soif = to be thirsty
+avoir froid = to be cold
+avoir chaud = to be hot
+avoir raison = to be right
+avoir tort = to be wrong
+avoir peur de = to be afraid of | Il a peur des chiens. = He's afraid of dogs.
+avoir besoin de = to need | J'ai besoin de repos. = I need rest.
+
+=== dialogue | Le premier jour | Thomas starts a new job. Notice where the conversation changes from vous to tu.
+F Nadia: Bonjour, vous êtes le nouveau technicien ? = Hello, are you the new technician?
+M Thomas: Oui, bonjour. Je m'appelle Thomas Girard. = Yes, hello. My name is Thomas Girard.
+F Nadia: Enchantée. Moi, c'est Nadia. Je suis la directrice. = Pleased to meet you. I'm Nadia. I'm the director.
+M Thomas: Enchanté, madame. = Pleased to meet you, ma'am.
+F Nadia: Ici, on se tutoie ! Tu es d'où ? = We all say "tu" here! Where are you from?
+M Thomas: Je suis belge, mais j'habite à Vancouver depuis deux ans. = I'm Belgian, but I've lived in Vancouver for two years.
+F Nadia: Et tu parles quelles langues ? = And what languages do you speak?
+M Thomas: Je parle français, anglais et un peu espagnol. = I speak French, English and a little Spanish.
+F Nadia: Parfait. Voici Lucas. C'est ton collègue. Il est ingénieur. = Perfect. This is Lucas. He's your colleague. He's an engineer.
+M Thomas: Salut, Lucas ! = Hi, Lucas!
+? What is Thomas's job? | Technician | Engineer | Director | Teacher
+w Nadia asks *vous êtes le nouveau technicien ?* The engineer is Lucas, and the director is Nadia.
+? How long has he lived in Vancouver? | Two years | Ten years | Two months | Twelve years
+w *Depuis deux ans*. With *depuis*, French uses the present for something that's still true.
+? What does Nadia want people at work to do? | Say *tu* to each other | Speak English | Arrive early | Learn Spanish
+w *On se tutoie* means "we say tu to each other". From that line on, she says *tu es* and *tu parles*.
+
+=== questions
+1 recognize
+a Which form goes with *nous*? | *sommes* | *êtes* | *sont* | *est*
+w *Nous sommes*. It's the only form of *être* that starts with "som".
+b Which one means "they are", about two women? | *elles sont* | *ils sont* | *elles ont* | *elle est*
+w *Elles ont* is "they have". The s of *sont* makes it "are".
+1 recall
+a I'm late. = Je suis en retard.
+w *En retard* is about a person or a train. *Tard* is about the time of day.
+b You're ready. (formal, to a man) = Vous êtes prêt.
+w *Vous* takes *êtes*, even for one person. The adjective stays singular.
+1 transform
+a Say it about *nous*: *Je suis au bureau.* = Nous sommes au bureau.
+w *Je suis*, *nous sommes*: no resemblance, so it has to be learned.
+b Say it about *ils*: *Il est à Montréal.* = Ils sont à Montréal.
+w You hear the difference here: *est* and *sont*.
+1 fix
+a Vous est en avance. = Vous êtes en avance. | *Vous* goes with *êtes* | *En avance* should be *en avant* | *Vous* needs a plural noun after it
+w *Est* belongs to *il*, *elle* and *on*.
+b On sommes fatigués. = On est fatigués. / On est fatigué. | *On* takes the same form as *il*, even when it means "we" | *Fatigués* should be *fatiguer* | *On* should be *ont*
+w *On est* and *nous sommes* mean the same thing. Only the verb form differs.
+1 hear
+a Elles sont en retard.
+w You hear the s of *sont*, so it's "are", not "have".
+b Vous êtes prête ?
+w The t at the end tells you the question is for a woman: *prête*.
+1 use
+a Say where you are right now, with *je suis*. = Je suis à la maison. :: je suis \w+
+b Say something about you and a friend, with *on est* or *nous sommes*. = On est en retard. :: on est \w+|nous sommes \w+
+2 recognize
+a What does *Ils ont soif* mean? | They're thirsty | They're late | They're sleepy | They're cold
+w *Avoir soif*, literally "to have thirst".
+b How do you say "I'm cold"? | *J'ai froid* | *Je suis froid* | *Il fait froid* | *Je fais froid*
+w *Il fait froid* is about the weather. *Je suis froid* would mean you're a cold person.
+2 recall
+a I'm thirty years old. = J'ai trente ans.
+w *Avoir* and *ans*, every time.
+b We need help. (with *nous*) = Nous avons besoin d'aide.
+w *Avoir besoin de*, and *de* shortens to *d'* before *aide*.
+2 transform
+a Say it about *vous*: *Tu as raison.* = Vous avez raison.
+w *Tu as*, *vous avez*. You'd say the second one to a client.
+b Say it about *elles*: *Elle a faim.* = Elles ont faim.
+w *Elles ont*, with a z sound in the middle.
+2 fix
+a Je suis trente ans. = J'ai trente ans. | French uses *avoir* for age | *Trente* should take an s | *Ans* should be left out
+w "I have thirty years". *Être* never goes with an age.
+b Il est besoin d'un médecin. = Il a besoin d'un médecin. | "To need" is *avoir besoin de* | *Médecin* should have no article | *Besoin* should be a verb
+w All the expressions in this section are built with *avoir*.
+2 hear
+a Ils ont froid. ?? Which one do you hear? | *Ils ont froid* (they're cold) | *Il a froid* (he's cold) | *Ils sont froids* (they're cold to the touch) | *Elles ont froid* (they're cold, all women)
+w A z between *ils* and *ont* means "have".
+b Elle a soif et elle a chaud.
+w Two feelings, two times *avoir*.
+2 use
+a Say how old someone in your family is. = Ma mère a cinquante-cinq ans. :: \ba .*\bans\b
+b Say two things you feel right now, with *j'ai*. = J'ai faim et j'ai sommeil. :: j'ai (faim|soif|froid|chaud|sommeil|peur|raison|tort|besoin)
+3 recognize
+a What's the feminine of *directeur*? | *directrice* | *directeuse* | *directeure* | *directrise*
+w `-teur` often becomes `-trice`: *acteur, actrice*, *directeur, directrice*.
+b Which sentence is right? | *Elle est infirmière.* | *Elle est une infirmière.* | *Elle est infirmier.* | *Il est infirmière.*
+w No article after *être*, and the job matches the person.
+3 recall
+a She's a teacher. = Elle est enseignante. / Elle est professeure. / Elle est prof. / Elle est professeur.
+w No word for "a". The final t is heard because of the e.
+b He's Canadian. = Il est canadien. / C'est un Canadien.
+w Small c for the adjective, nasal ending for a man.
+3 transform
+a Change it to a woman: *Il est vendeur.* = Elle est vendeuse.
+w `-eur` becomes `-euse`, as in *serveur, serveuse*.
+b Change it to a woman: *Il est étranger.* = Elle est étrangère.
+w `-er` becomes `-ère`, and now you hear the r.
+3 fix
+a Je suis un étudiant. = Je suis étudiant. / Je suis étudiante. | A job or status takes no article after *être* | *Étudiant* needs a capital letter | *Suis* should be *ai*
+w English says "a student". French just says "student".
+b Ma sœur est canadien. = Ma sœur est canadienne. | The adjective matches the person it describes | *Canadien* needs a capital letter here | *Est* should be *a*
+w `-ien` becomes `-ienne`, and the n comes back to life.
+3 hear
+a Elle est informaticienne.
+w `-ienne` at the end: a clear n, so it's a woman.
+b Elle est québécoise. ?? Which one do you hear? | *Elle est québécoise* | *Il est québécois* | *Elles sont québécoises* | *Elle est française*
+w The z sound at the end comes from the feminine e.
+3 use
+a Say your job and your nationality. = Je suis technicien et je suis canadien. :: je suis \w+
+b Say the job and nationality of someone you know. = Ma voisine est infirmière. Elle est mexicaine. :: (est|c'est) \w+ && \b(il|elle|ma|mon|c'est|et)\b
+4 recognize
+a Fill the gap: *… un bon restaurant.* | *C'est* | *Il est* | *Elle est* | *Ce sont*
+w *Un* comes next, so it's *c'est*.
+b Fill the gap: *Et Julie ? … médecin.* | *Elle est* | *C'est* | *Il est* | *Ce sont*
+w A job with no article takes *elle est*.
+4 recall
+a He's a friend. = C'est un ami.
+w *Un* comes next, so *c'est*, not *il est*.
+b It's easy. = C'est facile.
+w An adjective about a situation: *c'est*.
+4 transform
+a Make it plural: *C'est un collègue.* = Ce sont des collègues. / C'est des collègues.
+w In writing, *ce sont* for several people. *Un* becomes *des*.
+b Rewrite it with *c'est*: *Il est ingénieur.* = C'est un ingénieur.
+w With *c'est*, the article has to come back.
+4 fix
+a Il est mon voisin. = C'est mon voisin. | Before *mon*, *un* or *le*, use *c'est* | *Voisin* should be *voisine* | *Mon* should be *ma*
+w Look at the word after the verb. If it's an article or *mon*, it's *c'est*.
+b C'est fatiguée, ma sœur. = Elle est fatiguée, ma sœur. | How a person feels takes *il est* or *elle est* | *Fatiguée* should lose its last e | *Ma sœur* has to come first
+w *C'est* and an adjective describe a situation, not a person.
+4 hear
+a C'est ma femme. Elle est ingénieure. / C'est ma femme. Elle est ingénieur.
+w Both rules in one breath: *c'est* before *ma*, *elle est* before a job.
+b Ce sont des étudiants. ?? Who is it about? | several people | one man | one woman
+w *Ce sont* is always plural.
+4 use
+a Introduce someone with *c'est*, then say what they're like with *il est* or *elle est*. = C'est Marc. Il est très gentil. :: c'est|ce sont && (il|elle) est|(ils|elles) sont
+b Say what you think of learning French, with *c'est*. = C'est difficile, mais c'est intéressant. :: c'est \w+
+5 recognize
+a You phone a landlord you've never met. Which question fits? | *Vous êtes disponible demain ?* | *Tu es disponible demain ?* | *T'es libre demain ?* | *Et toi, ça va ?*
+w A stranger, on business: *vous* from start to finish.
+b A friend asks you *Ça va ?* What do you answer? | *Ça va, et toi ?* | *Ça va, et vous ?* | *Enchanté.* | *Je vous en prie.*
+w *Et toi* goes with *tu*, *et vous* goes with *vous*.
+5 recall
+a What's your name? (formal) = Comment vous appelez-vous ? / Vous vous appelez comment ? / Comment est-ce que vous vous appelez ? / Quel est votre nom ?
+w *Vous* appears twice: once as the subject, once as the small extra word.
+b My name is Sofia. = Je m'appelle Sofia. / Moi, c'est Sofia. / Mon nom est Sofia. / Mon nom, c'est Sofia.
+w One verb, two l's: *je m'appelle*.
+5 transform
+a Make it formal: *Comment vas-tu ?* = Comment allez-vous ? / Vous allez comment ? / Comment est-ce que vous allez ?
+w The verb is *aller*: *tu vas*, *vous allez*.
+b Make it informal: *S'il vous plaît, vous avez l'heure ?* = S'il te plaît, tu as l'heure ? / S'il te plaît, est-ce que tu as l'heure ?
+w Two words change together: *vous plaît* to *te plaît*, *vous avez* to *tu as*.
+5 fix
+a Bonjour madame, tu es la directrice ? = Bonjour madame, vous êtes la directrice ? / Bonjour madame, êtes-vous la directrice ? / Bonjour madame, est-ce que vous êtes la directrice ? | You say *vous* to someone you call *madame* | *Directrice* should be *directeur* | *Bonjour* is only for mornings
+w *Madame* and *tu* don't go together.
+b Il m'appelle Thomas. (that's his own name) = Il s'appelle Thomas. | With *il*, the small word is *s'* | *Appelle* should have one l | *Thomas* needs an article
+w *Il m'appelle* means "he calls me". His own name is *il s'appelle*.
+5 hear
+a Comment vous appelez-vous ?
+w The standard way to ask a stranger's name.
+b Tu t'appelles comment ? ?? Who's probably asking? | someone your age at a party | a bank employee | the receptionist at a clinic | a police officer
+w *Tu* tells you the setting is informal.
+5 use
+a Introduce yourself to a stranger: name, city and job. = Bonjour, je m'appelle Marc. J'habite à Burnaby et je suis technicien. :: je m'appelle|mon nom && j'habite|je suis
+b Introduce a colleague to a client, politely. = Je vous présente Nadia. C'est ma collègue. :: je vous presente|voici && \w+ \w+
