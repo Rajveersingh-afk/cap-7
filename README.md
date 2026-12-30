@@ -23,7 +23,8 @@ Keys: `1` to `4` pick an answer, `Enter` checks and goes on, `↑` goes through 
 
 ## Sound
 
-France is recorded: every word and sentence has a small file in `audio/`. The other accents use the browser's own voices.
+France is recorded: every word and sentence has a small file in `audio/`, made with computer voices and checked by two
+speech recognizers. The other accents use the browser's own voices.
 Microsoft Edge has good ones for Québec, Belgium and Switzerland. The microphone also uses the browser: Edge and Chrome
 send what you say to Microsoft or Google to write it down.
 
@@ -98,10 +99,11 @@ fonts/ lib/ img/      Newsreader and Instrument Sans, the Supabase library, icon
 
 ## Credits
 
-The French is recorded with [Piper](https://github.com/OHF-Voice/piper1-gpl) voices: *siwis*, from the
-[SIWIS French Speech Synthesis Database](https://datashare.ed.ac.uk/handle/10283/2353) (CC BY 4.0), and *upmc*, from
-[UPMC Pierre and Jessica](https://github.com/marytts/upmc-pierre-data) (CC BY-SA 4.0). The recordings in `audio/` are shared under
-CC BY-SA 4.0. The fonts are under the SIL Open Font License, and the Supabase library under MIT.
+The recordings in `audio/` are machine-generated. Sentences are said by [Supertonic 3](https://huggingface.co/Supertone/supertonic-3)
+(OpenRAIL-M: anyone who shares them has to say that they're machine-generated). Single words are said by the
+[Piper](https://github.com/OHF-Voice/piper1-gpl) voice *siwis*, from the
+[SIWIS French Speech Synthesis Database](https://datashare.ed.ac.uk/handle/10283/2353) (CC BY 4.0). The fonts are under the SIL Open
+Font License, and the Supabase library under MIT.
 
 The questions are original and follow the format of the TEF. This site isn't connected to the TEF or to the Paris
 Chamber of Commerce, and its scores aren't official.

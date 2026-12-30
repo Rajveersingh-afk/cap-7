@@ -75,7 +75,7 @@ function drawLesson(c) {
       el('p', { class: 'goal' }, nice(c.goal)),
       el('p', { class: 'say' }, rich(c.tef)),
       standing(c.id) && el('p', { class: 'standing' }, standing(c.id)),
-      el('div', { class: 'row' }, go(), cover, el('span', { class: 'hint' }, 'Click anything in French to hear it.'))),
+      el('div', { class: 'row' }, go(), cover, el('span', { class: 'hint' }, 'Click anything in French to hear it. The voices are computer-made.'))),
     c.sections.map(s => el('section', { id: 'p' + s.point }, el('h2', {}, el('i', {}, s.point), nice(s.title)), s.blocks.map(drawBlock))),
     el('section', { id: 'words' }, el('h2', {}, plural(c.words.reduce((n, g) => n + g.items.length, 0), 'word')),
       el('p', { class: 'say' }, 'A bright line under the article is feminine, a dark one is masculine.'),

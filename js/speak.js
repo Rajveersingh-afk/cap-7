@@ -1,4 +1,5 @@
-// Everything you hear. France is recorded: one small file for each word and sentence, made by tools/audio.py.
+// Everything you hear. France is recorded: one small file for each word and sentence, made with computer
+// voices by tools/audio.py.
 // The other accents come from the browser's own voices, and Microsoft Edge has by far the best ones.
 const ACCENTS = { FR: ['France', 'fr-fr'], CA: ['Québec', 'fr-ca'], BE: ['Belgium', 'fr-be'], CH: ['Switzerland', 'fr-ch'] };
 
