@@ -228,7 +228,7 @@ w `-teur` often becomes `-trice`: *acteur, actrice*, *directeur, directrice*.
 b Which sentence is right? | *Elle est infirmière.* | *Elle est une infirmière.* | *Elle est infirmier.* | *Il est infirmière.*
 w No article after *être*, and the job matches the person.
 3 recall
-a She's a teacher. = Elle est enseignante. / Elle est professeure. / Elle est prof. / Elle est professeur.
+a She's a teacher. = Elle est enseignante. / Elle est professeure. / Elle est prof. / Elle est professeur. / Elle est institutrice.
 w No word for "a". The final t is heard because of the e.
 b He's Canadian. = Il est canadien. / C'est un Canadien.
 w Small c for the adjective, nasal ending for a man.

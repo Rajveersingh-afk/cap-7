@@ -21,7 +21,7 @@ French has one present where English has three. *Je travaille* is "I work", "I'm
 ! These verbs already contain the "for", "to" or "at": *chercher* (look for), *écouter* (listen to), *regarder* (look at), *demander* (ask for), *payer* (pay for). Add nothing: *j'écoute la radio*, *je cherche un emploi*.
 
 == 2 Verbs in -er with a twist
-A few common verbs adjust their spelling so that the sound stays right. *Nous* and *vous* keep the stem of the infinitive. The other four forms change.
+A few common verbs adjust their spelling so that the sound stays right. In `-ger` and `-cer` verbs, only *nous* changes. In the rest, *nous* and *vous* keep the stem of the infinitive and the other four forms change.
 | Verb | *je* | *nous* | What happens |
 | *manger* | *je mange* | *nous mangeons* | an e keeps the g soft |
 | *commencer* | *je commence* | *nous commençons* | a cedilla keeps the c soft |
@@ -71,7 +71,7 @@ Four irregular verbs you'll use every day.
 > Je prends le métro tous les jours. = I take the metro every day.
 > Elles apprennent le français. = They're learning French.
 > Il fait beau aujourd'hui. = The weather's nice today.
-! Only three verbs have no `-ez` after *vous*: *vous êtes*, *vous faites*, *vous dites*. There are no others.
+! Only three verbs have no `-ez` after *vous*: *vous êtes*, *vous faites*, *vous dites*. The only others are verbs built on them.
 ! *Nous faisons* is said "fuh-zon", not "fay-zon".
 
 == 5 Can, want, must, know
@@ -192,7 +192,7 @@ w `-ons` rhymes with *non*.
 b Vous arrivez demain ? ?? What's the question? | Are you arriving tomorrow? | Are they arriving tomorrow? | Did you arrive yesterday?
 w `-ez` sounds like "ay". It goes with *vous*.
 1 use
-a Say how long you've lived where you live now, with *depuis*. = J'habite à Surrey depuis trois ans. :: habit && depuis
+a Say how long you've lived where you live now, with *depuis*. = J'habite à Surrey depuis trois ans. :: (habit|\bvis\b|\bvit\b|vivons|\bsuis\b) && depuis
 b Say two things you do at work or at school. = Je travaille avec des clients et je donne des formations. :: \b(je|j'|on|nous) ?\w+.*\b(et|,|\.)
 2 recognize
 a Which one is spelled right? | *nous mangeons* | *nous mangons* | *nous mangez* | *nous mangeont*
@@ -248,7 +248,7 @@ w You hear the d at the end of *attendent*. In *il attend* it's silent.
 b Nous choisissons une date.
 w Two "s" sounds in a row: that's `-iss-`.
 3 use
-a Say what time you finish work or school. = Je finis à dix-sept heures. :: (je finis|on finit|nous finissons) .*(heure|midi|\d)
+a Say what time you finish work or school. = Je finis à dix-sept heures. :: (je finis|on finit|nous finissons) .*(heure|midi|minuit|\d)
 b Say something you wait for every day. = J'attends le bus tous les matins. :: attend
 4 recognize
 a Which one is right? | *vous faites* | *vous faisez* | *vous faitez* | *vous font*

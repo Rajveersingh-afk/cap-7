@@ -9,6 +9,8 @@ const Store = (() => {
   const read = key => { try { return JSON.parse(localStorage.getItem(key)) || {}; } catch { return {}; } };
   const write = (key, value) => { try { localStorage.setItem(key, JSON.stringify(value)); } catch { /* private window */ } };
   const LOCAL = 'cap7:data';
+  // The database gives the keys back in its own order, so they're sorted before comparing
+  const flat = x => JSON.stringify(x, (_, v) => v && typeof v === 'object' && !Array.isArray(v) ? Object.fromEntries(Object.keys(v).sort().map(k => [k, v[k]])) : v);
   let sb = null, keep = '', waiting = {}, timer, sending = false, newest = '', changed = () => {}, status = () => {};
 
   const apply = (list, id, row) => { if (!data[list]) return; if (row) data[list][id] = row; else delete data[list][id]; };
@@ -50,7 +52,7 @@ const Store = (() => {
       const { data: rows, error } = await ask.order('updated_at').order('list').order('id').range(from, from + 999);
       if (error) throw error;
       for (const r of rows) {
-        if (waiting[r.list + '/' + r.id] === undefined && JSON.stringify(data[r.list]?.[r.id]) !== JSON.stringify(r.data)) { apply(r.list, r.id, r.data); news = true; }
+        if (waiting[r.list + '/' + r.id] === undefined && flat(data[r.list]?.[r.id]) !== flat(r.data)) { apply(r.list, r.id, r.data); news = true; }
       }
       if (rows.length < 1000) { if (rows.length) newest = rows.at(-1).updated_at; return news; }
     }

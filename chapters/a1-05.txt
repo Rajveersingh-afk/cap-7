@@ -250,7 +250,7 @@ w *Parce que* always answers *pourquoi*.
 b Which one asks for a number? | *Combien de chambres ?* | *Comment est la chambre ?* | *Quelle chambre ?* | *Où est la chambre ?*
 w *Combien* and *comment* start the same way, so listen to the end.
 4 recall
-a When does it start? (with *est-ce que*) = Quand est-ce que ça commence ?
+a When does it start? (with *est-ce que*) = Quand est-ce que ça commence ? / Quand est-ce que cela commence ? / Quand est-ce qu'il commence ? / Quand est-ce qu'elle commence ?
 w Question word, *est-ce que*, then a normal sentence.
 b Where do you live? (formal, swap verb and pronoun) = Où habitez-vous ?
 w Question word, verb, hyphen, pronoun.

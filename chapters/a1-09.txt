@@ -25,12 +25,13 @@ For a person, or a person's office, use *chez*: *chez Paul*, *chez le médecin*,
 | a feminine country, most end in e | *en France* | *de France* |
 | a masculine country | *au Canada* | *du Canada* |
 | a plural country | *aux États-Unis* | *des États-Unis* |
-| a feminine province, or one with a vowel | *en Colombie-Britannique*, *en Ontario* | *de Colombie-Britannique*, *d'Ontario* |
+| a feminine province, or one that starts with a vowel | *en Colombie-Britannique*, *en Ontario* | *de la Colombie-Britannique*, *de l'Ontario* |
 | a masculine province | *au Québec*, *au Manitoba* | *du Québec*, *du Manitoba* |
 *Le Mexique* and *le Cambodge* end in e and are masculine anyway: *au Mexique*.
 > J'habite à Vancouver, en Colombie-Britannique. = I live in Vancouver, in British Columbia.
 > Elle vient du Mexique, mais elle travaille au Canada. = She's from Mexico, but she works in Canada.
 > Mes cousins habitent aux États-Unis. = My cousins live in the United States.
+- After *de*, a feminine country drops its article (*de France*), but a province keeps it (*de l'Ontario*).
 - With *visiter* there's no "to", so the article stays: *je voudrais visiter la France*.
 ! *À Québec* is in the city. *Au Québec* is anywhere in the province. In a recording, that one vowel can be the whole answer.
 
@@ -151,7 +152,7 @@ M Voyageur: Merci, c'est gentil. = Thank you, that's kind.
 ? When will the train leave? | 2:50 p.m. | 2:20 p.m. | 2:30 p.m. | 4:50 p.m.
 w 14:20 plus thirty minutes. Expect to do one small sum in announcements.
 ? What has changed, besides the time? | The track | The destination | The price | The number of stops
-w *Voie 7, et non voie 4*: "and not" gives you the old information.
+w *Et non de la voie 4~quatre*: "and not" gives you the old track.
 ? How does he get to Kingston? | He gets off at the third stop | He changes trains in Ottawa | He takes a bus | He buys another ticket
 w *C'est direct* means no change.
 

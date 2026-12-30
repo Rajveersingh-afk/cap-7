@@ -196,7 +196,7 @@ b J'ai trente et deux ans. = J'ai trente-deux ans. | *Et* is only used before *u
 w *Trente et un*, but *trente-deux*, *trente-trois*.
 1 hear
 a Il y a treize places. ?? How many seats are there? | 13 | 3 | 30 | 16
-w *Trois*, *treize*, *trente*: one, two and three sounds after the "tr".
+w Listen to the end: *trois* finishes in "wa", *treize* in a z sound, *trente* in a t.
 b Il y a soixante-six personnes. ?? How many people are there? | 66 | 60 | 76 | 56
 w *Soixante*, then wait: *six*.
 1 use
